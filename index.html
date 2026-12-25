@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plate Story - What can I cook with what I have?</title>
+  <meta name="description" content="Plate Story: add the ingredients you have, pick a cuisine and get a full recipe with a photo and step-by-step instructions.">
+  <meta name="theme-color" content="#B8430F">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preload" href="fonts/tajawal-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar__in">
+      <a class="brand" href="./">
+        <svg class="brand__logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#B8430F"/><g transform="translate(7.04 6.65) scale(.78)"><path d="M9 36H55C55 47 45.5 56 32 56C18.5 56 9 47 9 36Z" fill="#FFF8EE"/><path d="M18 41C20 47 25 51 32 51" fill="none" stroke="#B8430F" stroke-width="2.6" stroke-linecap="round"/><path d="M21 30C17.5 26 24.5 22.5 21 17M32 30C27.5 25 36.5 20 32 9M43 30C39.5 26 46.5 22.5 43 17" fill="none" stroke="#FFF8EE" stroke-width="3.6" stroke-linecap="round"/></g></svg>
+        <span class="brand__text"><span class="brand__name" data-i18n="app_name">Plate Story</span><span class="brand__tag" data-i18n="app_tagline">Cook with what you have</span></span>
+      </a>
+      <button id="lang-btn" class="btn btn--ghost btn--small" type="button" lang="ar">العربية</button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <p id="boot-msg" class="boot" role="status" data-i18n="loading">Loading recipes…</p>
+
+    <!-- 1. HOME -->
+    <section id="view-home" hidden aria-labelledby="home-title">
+      <h1 id="home-title" tabindex="-1" data-i18n="hero_title">What can I cook with what I have?</h1>
+      <p class="lead" data-i18n="hero_sub"></p>
+
+      <form id="home-form" class="card" novalidate>
+        <div class="field">
+          <label for="ing-input" class="label" data-i18n="ing_label">Your ingredients</label>
+          <div class="chipbox" id="chipbox">
+            <ul id="chips" class="chips"></ul>
+            <div class="inputrow">
+              <input id="ing-input" type="text" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="off" spellcheck="false"
+                     role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest" aria-describedby="ing-hint">
+              <button id="add-btn" class="btn btn--soft" type="button" data-i18n="ing_add">Add</button>
+            </div>
+            <ul id="suggest" class="suggest" role="listbox" hidden></ul>
+          </div>
+          <p id="ing-hint" class="hint" data-i18n="ing_hint"></p>
+          <p id="unknown-note" class="note" role="status" hidden></p>
+
+          <div class="picker" id="picker">
+            <p class="label picker__title" id="picker-title" data-i18n="picker_title">Or tap the pictures</p>
+            <div id="picker-tabs" class="ptabs" role="group" aria-labelledby="picker-title"></div>
+            <div id="picker-grid" class="tiles"></div>
+            <p class="hint" data-i18n="picker_hint"></p>
+          </div>
+        </div>
+
+        <fieldset class="field">
+          <legend class="label" data-i18n="cuisine_label">Cuisine</legend>
+          <div id="cuisine-opts" class="pills"></div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend class="label" data-i18n="pref_label">Preferences (optional)</legend>
+          <div id="pref-opts" class="pills"></div>
+        </fieldset>
+
+        <label class="check"><input type="checkbox" id="strict" checked aria-describedby="strict-hint"><span data-i18n="strict_label"></span></label>
+        <p id="strict-hint" class="hint hint--check" data-i18n="strict_hint"></p>
+        <label class="check"><input type="checkbox" id="staples" checked><span data-i18n="staples_label"></span></label>
+
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <button class="btn btn--primary btn--big" type="submit" data-i18n="find_btn">Find my recipe</button>
+      </form>
+    </section>
+
+    <!-- 2. RECIPE (filled by app.js) -->
+    <section id="view-recipe" hidden></section>
+
+    <!-- 3. LAST MATCH SEEN -->
+    <section id="view-done" class="card center" hidden aria-labelledby="done-title">
+      <h2 id="done-title" tabindex="-1" data-i18n="done_title"></h2>
+      <p id="done-text"></p>
+      <div class="btnrow">
+        <button class="btn btn--primary" type="button" id="again-btn" data-i18n="start_again"></button>
+        <button class="btn btn--soft" type="button" data-action="home" data-i18n="back_btn"></button>
+      </div>
+    </section>
+
+    <!-- 4. NOTHING FOUND -->
+    <section id="view-none" class="card center" hidden aria-labelledby="none-title">
+      <h2 id="none-title" tabindex="-1" data-i18n="none_title"></h2>
+      <p id="none-text" data-i18n="none_text"></p>
+      <div class="btnrow">
+        <button class="btn" type="button" id="closest-btn" data-i18n="closest_btn" hidden></button>
+        <button class="btn btn--primary" type="button" data-action="home" data-i18n="back_btn"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="premium">
+        <button id="premium-btn" class="btn btn--gold" type="button" data-i18n="premium_btn">Premium (coming soon)</button>
+        <p class="hint" data-i18n="premium_note"></p>
+        <p id="premium-thanks" class="thanks" role="status"></p>
+      </div>
+
+      <details class="team">
+        <summary data-i18n="team_title">For the team and testers</summary>
+        <p id="team-text"></p>
+        <div class="btnrow btnrow--start">
+          <button id="csv-btn" class="btn btn--soft" type="button" data-i18n="csv_btn">Download feedback (CSV)</button>
+          <button id="clear-btn" class="btn btn--ghost" type="button" data-i18n="clear_btn">Clear saved data</button>
+        </div>
+        <p id="team-stats" class="stats"></p>
+        <p id="team-msg" class="thanks" role="status"></p>
+      </details>
+
+      <p class="fine" data-i18n="footer_note"></p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,496 @@
+{
+  "_comment": [
+    "Pictures for the ingredients. One entry per ingredient name (the same name_en as in recipes.json, lowercase).",
+    "group: which tab of the picture picker it appears in (protein, veg, herbs, dairy, grain, spice, pantry).",
+    "emoji: a temporary placeholder picture. If it is empty, a coloured letter is shown instead.",
+    "image: the path of your real photo, for example images/ingredients/chicken.jpg. When it is filled, the photo replaces the placeholder everywhere.",
+    "Easiest way: save each photo as images/ingredients/<name>.jpg (spaces become dashes: tomato-paste.jpg) and run  python tools/scan_ingredient_photos.py"
+  ],
+  "ingredients": {
+    "almond milk": {
+      "group": "dairy",
+      "emoji": "🥛",
+      "image": ""
+    },
+    "almonds": {
+      "group": "pantry",
+      "emoji": "🥜",
+      "image": ""
+    },
+    "baharat": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "baking powder": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "banana": {
+      "group": "herbs",
+      "emoji": "🍌",
+      "image": ""
+    },
+    "bay leaves": {
+      "group": "spice",
+      "emoji": "🍃",
+      "image": ""
+    },
+    "bell pepper": {
+      "group": "veg",
+      "emoji": "🫑",
+      "image": ""
+    },
+    "black beans": {
+      "group": "pantry",
+      "emoji": "🫘",
+      "image": ""
+    },
+    "black pepper": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "bread crumbs": {
+      "group": "grain",
+      "emoji": "🍞",
+      "image": ""
+    },
+    "butter": {
+      "group": "dairy",
+      "emoji": "🧈",
+      "image": ""
+    },
+    "cardamom": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "carrot": {
+      "group": "veg",
+      "emoji": "🥕",
+      "image": ""
+    },
+    "cashews": {
+      "group": "pantry",
+      "emoji": "🥜",
+      "image": ""
+    },
+    "celery": {
+      "group": "herbs",
+      "emoji": "🥬",
+      "image": ""
+    },
+    "cheese": {
+      "group": "dairy",
+      "emoji": "🧀",
+      "image": ""
+    },
+    "chicken": {
+      "group": "protein",
+      "emoji": "🍗",
+      "image": ""
+    },
+    "chickpeas": {
+      "group": "pantry",
+      "emoji": "🫘",
+      "image": ""
+    },
+    "chili powder": {
+      "group": "spice",
+      "emoji": "🌶️",
+      "image": ""
+    },
+    "cinnamon": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "cream": {
+      "group": "dairy",
+      "emoji": "🥛",
+      "image": ""
+    },
+    "cumin": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "curry powder": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "dates": {
+      "group": "herbs",
+      "emoji": "",
+      "image": ""
+    },
+    "digestive biscuits": {
+      "group": "grain",
+      "emoji": "🍪",
+      "image": ""
+    },
+    "dill": {
+      "group": "herbs",
+      "emoji": "🌿",
+      "image": ""
+    },
+    "dried lime": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "dried oregano": {
+      "group": "spice",
+      "emoji": "🌿",
+      "image": ""
+    },
+    "egg": {
+      "group": "protein",
+      "emoji": "🥚",
+      "image": ""
+    },
+    "eggplant": {
+      "group": "veg",
+      "emoji": "🍆",
+      "image": ""
+    },
+    "fava beans": {
+      "group": "pantry",
+      "emoji": "🫘",
+      "image": ""
+    },
+    "fish": {
+      "group": "protein",
+      "emoji": "🐟",
+      "image": ""
+    },
+    "flour": {
+      "group": "grain",
+      "emoji": "🌾",
+      "image": ""
+    },
+    "fresh basil": {
+      "group": "herbs",
+      "emoji": "🌿",
+      "image": ""
+    },
+    "fresh coriander": {
+      "group": "herbs",
+      "emoji": "🌿",
+      "image": ""
+    },
+    "fresh ginger": {
+      "group": "herbs",
+      "emoji": "",
+      "image": ""
+    },
+    "garam masala": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "garlic": {
+      "group": "veg",
+      "emoji": "🧄",
+      "image": ""
+    },
+    "garlic powder": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "ghee": {
+      "group": "dairy",
+      "emoji": "🧈",
+      "image": ""
+    },
+    "green chili": {
+      "group": "veg",
+      "emoji": "🌶️",
+      "image": ""
+    },
+    "green onion": {
+      "group": "veg",
+      "emoji": "🌱",
+      "image": ""
+    },
+    "ground coriander": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "ground ginger": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "honey": {
+      "group": "pantry",
+      "emoji": "🍯",
+      "image": ""
+    },
+    "ketchup": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "kidney beans": {
+      "group": "pantry",
+      "emoji": "🫘",
+      "image": ""
+    },
+    "lamb": {
+      "group": "protein",
+      "emoji": "🍖",
+      "image": ""
+    },
+    "lemon": {
+      "group": "herbs",
+      "emoji": "🍋",
+      "image": ""
+    },
+    "lettuce": {
+      "group": "herbs",
+      "emoji": "🥬",
+      "image": ""
+    },
+    "lime": {
+      "group": "herbs",
+      "emoji": "🍋",
+      "image": ""
+    },
+    "mayonnaise": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "milk": {
+      "group": "dairy",
+      "emoji": "🥛",
+      "image": ""
+    },
+    "minced meat": {
+      "group": "protein",
+      "emoji": "🥩",
+      "image": ""
+    },
+    "molokhiya": {
+      "group": "herbs",
+      "emoji": "🥬",
+      "image": ""
+    },
+    "mushrooms": {
+      "group": "veg",
+      "emoji": "🍄",
+      "image": ""
+    },
+    "mustard": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "okra": {
+      "group": "veg",
+      "emoji": "",
+      "image": ""
+    },
+    "olive oil": {
+      "group": "pantry",
+      "emoji": "🫒",
+      "image": ""
+    },
+    "olives": {
+      "group": "herbs",
+      "emoji": "🫒",
+      "image": ""
+    },
+    "onion": {
+      "group": "veg",
+      "emoji": "🧅",
+      "image": ""
+    },
+    "parsley": {
+      "group": "herbs",
+      "emoji": "🌿",
+      "image": ""
+    },
+    "pasta": {
+      "group": "grain",
+      "emoji": "🍝",
+      "image": ""
+    },
+    "pine nuts": {
+      "group": "pantry",
+      "emoji": "🌰",
+      "image": ""
+    },
+    "pistachio": {
+      "group": "pantry",
+      "emoji": "🥜",
+      "image": ""
+    },
+    "pita bread": {
+      "group": "grain",
+      "emoji": "🫓",
+      "image": ""
+    },
+    "pomegranate molasses": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "potato": {
+      "group": "veg",
+      "emoji": "🥔",
+      "image": ""
+    },
+    "powdered milk": {
+      "group": "dairy",
+      "emoji": "🥛",
+      "image": ""
+    },
+    "raisins": {
+      "group": "herbs",
+      "emoji": "🍇",
+      "image": ""
+    },
+    "red lentils": {
+      "group": "pantry",
+      "emoji": "🫘",
+      "image": ""
+    },
+    "rice": {
+      "group": "grain",
+      "emoji": "🍚",
+      "image": ""
+    },
+    "rose water": {
+      "group": "pantry",
+      "emoji": "🌹",
+      "image": ""
+    },
+    "saffron": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "salt": {
+      "group": "spice",
+      "emoji": "🧂",
+      "image": ""
+    },
+    "semolina": {
+      "group": "grain",
+      "emoji": "🌾",
+      "image": ""
+    },
+    "sliced bread": {
+      "group": "grain",
+      "emoji": "🍞",
+      "image": ""
+    },
+    "sour cream": {
+      "group": "dairy",
+      "emoji": "🥣",
+      "image": ""
+    },
+    "spinach": {
+      "group": "herbs",
+      "emoji": "🥬",
+      "image": ""
+    },
+    "stock cubes": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "sugar": {
+      "group": "pantry",
+      "emoji": "🍬",
+      "image": ""
+    },
+    "sumac": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "sweet corn": {
+      "group": "veg",
+      "emoji": "🌽",
+      "image": ""
+    },
+    "tahina": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "tamarind": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "tomato": {
+      "group": "veg",
+      "emoji": "🍅",
+      "image": ""
+    },
+    "tomato paste": {
+      "group": "pantry",
+      "emoji": "🥫",
+      "image": ""
+    },
+    "tortilla": {
+      "group": "grain",
+      "emoji": "🫓",
+      "image": ""
+    },
+    "turkey slices": {
+      "group": "protein",
+      "emoji": "🦃",
+      "image": ""
+    },
+    "turmeric": {
+      "group": "spice",
+      "emoji": "",
+      "image": ""
+    },
+    "vegetable oil": {
+      "group": "pantry",
+      "emoji": "🌻",
+      "image": ""
+    },
+    "vermicelli": {
+      "group": "grain",
+      "emoji": "🍜",
+      "image": ""
+    },
+    "vinegar": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "water": {
+      "group": "pantry",
+      "emoji": "💧",
+      "image": ""
+    },
+    "yeast": {
+      "group": "pantry",
+      "emoji": "",
+      "image": ""
+    },
+    "yogurt": {
+      "group": "dairy",
+      "emoji": "🥣",
+      "image": ""
+    },
+    "zucchini": {
+      "group": "veg",
+      "emoji": "🥒",
+      "image": ""
+    }
+  }
+}

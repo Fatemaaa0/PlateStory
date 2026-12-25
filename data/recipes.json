@@ -1,0 +1,4008 @@
+{
+  "_comment": [
+    "Recipes with \"sample\": false are the team's own recipes (written in our own words from the team's cookbook and family basbousa). Their time_minutes and servings are ESTIMATES - check them when you cook each dish. Recipes with \"sample\": true are demo recipes to replace.",
+    "The sample recipes make the website work for the demo. Before the user test: cook each recipe, correct the amounts and steps, take your own photo, and set \"sample\" to false. All photos are still placeholders - replace them with your own photos of the finished dishes.",
+    "How to replace a photo: put your photo in the images folder (for example images/chicken-machboos.jpg) and change the \"image\" path of that recipe.",
+    "Keep ONE name per ingredient (the same name_en and name_ar everywhere) - the matching compares names. Run  python tools/check_data.py  after editing to catch mistakes.",
+    "cuisine must be one of: bahraini, gulf, indian, italian, mexican, american. Choosing 'Gulf' on the site also shows Bahraini recipes.",
+    "tags can be: vegan, vegetarian, no-dairy, no-gluten. A vegan recipe should also carry vegetarian and no-dairy.",
+    "\"optional\": true ingredients are shown but are not counted in the match percentage. \"staples\" (salt, pepper, oil, water) are assumed to be at home when the user keeps that box ticked.",
+    "\"main\": false marks a flavour / basics ingredient (oil, water, salt, spices, herbs, sauces, garlic...). The site never blocks a recipe because of these: if the user does not have one, it suggests a swap or says it can be left out. An ingredient without \"main\" counts as a MAIN ingredient (what the dish is built from) and is used for the match. Optional ingredients are not counted either way."
+  ],
+  "staples": [
+    "salt",
+    "black pepper",
+    "water",
+    "vegetable oil"
+  ],
+  "aliases": {
+    "rice": [
+      "رز",
+      "basmati rice",
+      "رز بسمتي"
+    ],
+    "chicken": [
+      "دجاجة",
+      "فراخ",
+      "chicken breast",
+      "chicken thighs"
+    ],
+    "tomato": [
+      "بندورة",
+      "طماطه",
+      "tomatoes"
+    ],
+    "onion": [
+      "بصلة",
+      "onions"
+    ],
+    "potato": [
+      "بطاطا",
+      "potatoes"
+    ],
+    "egg": [
+      "بيضة",
+      "eggs"
+    ],
+    "garlic": [
+      "فص ثوم",
+      "تُوم"
+    ],
+    "lemon": [
+      "ليمون",
+      "ليمون حامض"
+    ],
+    "lime": [
+      "ليم"
+    ],
+    "dried lime": [
+      "لومي",
+      "loomi",
+      "ليمون أسود",
+      "black lime"
+    ],
+    "yogurt": [
+      "لبن",
+      "laban",
+      "yoghurt",
+      "جوجرت"
+    ],
+    "cheese": [
+      "جبن",
+      "cheddar",
+      "mozzarella",
+      "جبنة شيدر",
+      "parmesan",
+      "جبنة بارميزان",
+      "جبن موزاريلا"
+    ],
+    "pasta": [
+      "spaghetti",
+      "macaroni",
+      "penne",
+      "سباغيتي",
+      "مكرونة",
+      "اسباغيتي"
+    ],
+    "flour": [
+      "طحين",
+      "all-purpose flour"
+    ],
+    "fresh coriander": [
+      "cilantro",
+      "coriander",
+      "كزبره",
+      "كزبرة"
+    ],
+    "fresh basil": [
+      "basil",
+      "ريحان"
+    ],
+    "parsley": [
+      "بقدونس",
+      "بقدنوس"
+    ],
+    "bell pepper": [
+      "capsicum",
+      "فلفل ألوان",
+      "فلفل حلو"
+    ],
+    "green chili": [
+      "chili",
+      "hot pepper",
+      "فلفل حار"
+    ],
+    "chili powder": [
+      "chilli powder",
+      "red chili powder",
+      "فلفل احمر"
+    ],
+    "red lentils": [
+      "lentils",
+      "عدس"
+    ],
+    "chickpeas": [
+      "garbanzo",
+      "حمّص",
+      "حمص"
+    ],
+    "fava beans": [
+      "foul",
+      "ful",
+      "فول مدمس"
+    ],
+    "black pepper": [
+      "pepper",
+      "فلفل اسود",
+      "فلفل"
+    ],
+    "vegetable oil": [
+      "oil",
+      "cooking oil",
+      "زيت",
+      "زيت طبخ"
+    ],
+    "turmeric": [
+      "كركم",
+      "كركوم"
+    ],
+    "baharat": [
+      "بهارات",
+      "mixed spice",
+      "allspice",
+      "بهارات مشكلة"
+    ],
+    "baking powder": [
+      "بيكنج بودر",
+      "بيكنغ باودر"
+    ],
+    "tortilla": [
+      "tortillas",
+      "wraps",
+      "تورتيلا"
+    ],
+    "pita bread": [
+      "pita",
+      "خبز",
+      "arabic bread",
+      "bread"
+    ],
+    "sweet corn": [
+      "corn",
+      "ذرة"
+    ],
+    "butter": [
+      "زبده"
+    ],
+    "almond milk": [
+      "حليب لوز"
+    ],
+    "minced meat": [
+      "ground beef",
+      "ground meat",
+      "mince",
+      "beef mince",
+      "minced beef",
+      "لحم بقري مفروم",
+      "مفروم"
+    ],
+    "eggplant": [
+      "aubergine",
+      "brinjal",
+      "بتنجان",
+      "باذنجان"
+    ],
+    "zucchini": [
+      "courgette",
+      "كوسة"
+    ],
+    "fish": [
+      "zebaidy",
+      "zubaidi",
+      "hammour",
+      "white fish",
+      "fish fillet",
+      "سمكة",
+      "زبيدي"
+    ],
+    "raisins": [
+      "sultanas",
+      "زبيب"
+    ],
+    "pine nuts": [
+      "pinenuts",
+      "pine nut"
+    ],
+    "almonds": [
+      "almond",
+      "لوز"
+    ],
+    "pistachio": [
+      "pistachios",
+      "فستق حلبي"
+    ],
+    "cashews": [
+      "cashew",
+      "كاجو"
+    ],
+    "cinnamon": [
+      "cinnamon stick",
+      "قرفه",
+      "دارسين"
+    ],
+    "bay leaves": [
+      "bay leaf",
+      "ورق غار",
+      "لورا"
+    ],
+    "ground coriander": [
+      "coriander powder",
+      "كزبرة ناعمة"
+    ],
+    "tamarind": [
+      "tamarind juice",
+      "تمر هندي",
+      "tamarind paste"
+    ],
+    "okra": [
+      "bamia",
+      "bamya",
+      "bhindi",
+      "ladyfinger",
+      "بامية",
+      "باميا"
+    ],
+    "molokhiya": [
+      "molokhia",
+      "mulukhiyah",
+      "jute leaves",
+      "ملوخيه"
+    ],
+    "ketchup": [
+      "catsup",
+      "tomato ketchup",
+      "كاتشب"
+    ],
+    "mayonnaise": [
+      "mayo",
+      "مايونيز"
+    ],
+    "mustard": [
+      "خردل"
+    ],
+    "vinegar": [
+      "خل"
+    ],
+    "olives": [
+      "olive",
+      "black olives",
+      "green olives",
+      "زيتون"
+    ],
+    "celery": [
+      "كرفس"
+    ],
+    "dill": [
+      "شبت"
+    ],
+    "lettuce": [
+      "خس"
+    ],
+    "tahina": [
+      "tahini",
+      "harda",
+      "هردة",
+      "طحينه",
+      "طحينة"
+    ],
+    "dates": [
+      "date",
+      "tamr",
+      "تمور"
+    ],
+    "digestive biscuits": [
+      "digestive",
+      "digestive biscuit",
+      "biscuits",
+      "biscuit",
+      "بسكويت",
+      "دايجستف"
+    ],
+    "bread crumbs": [
+      "breadcrumbs",
+      "panko",
+      "بقسماط"
+    ],
+    "sliced bread": [
+      "toast",
+      "toast bread",
+      "sandwich bread",
+      "white bread",
+      "توست",
+      "خبز التوست",
+      "خبز شرائح"
+    ],
+    "semolina": [
+      "sooji",
+      "suji",
+      "سميد"
+    ],
+    "powdered milk": [
+      "milk powder",
+      "dry milk",
+      "بودرة الحليب",
+      "حليب بودره"
+    ],
+    "cream": [
+      "qishta",
+      "kashta",
+      "ashta",
+      "heavy cream",
+      "thick cream",
+      "geemar",
+      "قيمر",
+      "كريمة",
+      "كريم",
+      "قشطه"
+    ],
+    "mushrooms": [
+      "mushroom",
+      "مشروم",
+      "فطر"
+    ],
+    "sumac": [
+      "سماق",
+      "somaq"
+    ],
+    "yeast": [
+      "dry yeast",
+      "instant yeast",
+      "خميره"
+    ],
+    "spinach": [
+      "frozen spinach",
+      "سبانخ"
+    ],
+    "green onion": [
+      "spring onion",
+      "scallion",
+      "scallions",
+      "بصل اخضر",
+      "بصل أخضر"
+    ],
+    "turkey slices": [
+      "turkey",
+      "ديك رومي",
+      "ديك رومي مقطع"
+    ],
+    "pomegranate molasses": [
+      "pomegranate syrup",
+      "دبس الرمان",
+      "دبس رمان"
+    ],
+    "stock cubes": [
+      "stock cube",
+      "bouillon",
+      "bouillon cube",
+      "maggi",
+      "مكعب مرق",
+      "مكعبات"
+    ]
+  },
+  "recipes": [
+    {
+      "id": "basbousa",
+      "name_en": "Basbousa with cream (qishta)",
+      "name_ar": "بسبوسة بالقشطة",
+      "cuisine": "gulf",
+      "time_minutes": 45,
+      "servings": 8,
+      "tags": [
+        "vegetarian"
+      ],
+      "image": "images/basbousa.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "semolina",
+          "name_ar": "سميد",
+          "qty_en": "1½ cans",
+          "qty_ar": "علبة ونصف"
+        },
+        {
+          "name_en": "cream",
+          "name_ar": "قشطة",
+          "qty_en": "1 can",
+          "qty_ar": "علبة"
+        },
+        {
+          "name_en": "powdered milk",
+          "name_ar": "حليب بودرة",
+          "qty_en": "1 can",
+          "qty_ar": "علبة"
+        },
+        {
+          "name_en": "sugar",
+          "name_ar": "سكر",
+          "qty_en": "1 can",
+          "qty_ar": "علبة"
+        },
+        {
+          "name_en": "baking powder",
+          "name_ar": "بيكنج باودر",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة"
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "½ can",
+          "qty_ar": "نصف علبة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 can",
+          "qty_ar": "علبة",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Turn the oven on, with heat from the top and the bottom, before you start so it is already hot.",
+        "Spoon the cream (qishta) into a bowl and keep it aside. Rinse the empty cream can: you will use it as your measuring cup for everything else.",
+        "In a large bowl, mix 1½ cans of semolina with 1 can of powdered milk, 1 can of sugar, 1 can of water, ½ can of oil and the baking powder. Do not skip the baking powder: without it the basbousa turns doughy and does not rise.",
+        "Grease a baking dish (Pyrex) with a little oil so the basbousa does not stick.",
+        "Pour about half of the mixture into the dish and spread the cream over it in an even layer. Loosen the rest of the mixture with a splash of water and pour it on top.",
+        "Bake for 20 to 25 minutes with the top and bottom heat on the whole time, but turn the top heat down so the top does not burn. Let it cool a little, then cut it into pieces."
+      ],
+      "steps_ar": [
+        "شغّل الفرن على حرارة من فوق ومن تحت قبل أن تبدأ، حتى يكون ساخنًا عند إدخال الصينية.",
+        "ضع القشطة في وعاء جانبي. اغسل علبة القشطة الفارغة، فستستخدمها ككوب قياس لباقي المكونات.",
+        "في وعاء كبير اخلط علبة ونصف من السميد مع علبة حليب بودرة وعلبة سكر وعلبة ماء ونصف علبة زيت والبيكنج باودر. لا تنسَ البيكنج باودر، فبدونه تصبح البسبوسة عجينية ولا تنتفخ.",
+        "ادهن صينية (بايركس) بقليل من الزيت حتى لا تلتصق البسبوسة.",
+        "اسكب نصف الخليط تقريبًا في الصينية وافرد القشطة فوقه بطبقة متساوية. خفّف باقي الخليط بقليل من الماء واسكبه فوق القشطة.",
+        "أدخلها الفرن 20 إلى 25 دقيقة والحرارة من فوق ومن تحت شغّالة طوال الوقت، لكن خفّف حرارة الفوق حتى لا تحترق. اتركها تبرد قليلًا ثم قطّعها."
+      ]
+    },
+    {
+      "id": "chicken-machboos",
+      "name_en": "Chicken machboos",
+      "name_ar": "مچبوس دجاج",
+      "cuisine": "bahraini",
+      "time_minutes": 120,
+      "servings": 5,
+      "tags": [
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/chicken-machboos.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "1 (about 800 g)",
+          "qty_ar": "1 (نحو 800 غرام)"
+        },
+        {
+          "name_en": "rice",
+          "name_ar": "أرز",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "4 cloves",
+          "qty_ar": "4 فص",
+          "main": false
+        },
+        {
+          "name_en": "tomato paste",
+          "name_ar": "معجون الطماطم",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "baharat",
+          "name_ar": "بهارات خليجية",
+          "qty_en": "2 tsp",
+          "qty_ar": "2 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "dried lime",
+          "name_ar": "ليمون أسود مجفف",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "4 cups",
+          "qty_ar": "4 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "cinnamon",
+          "name_ar": "قرفة",
+          "qty_en": "1 stick",
+          "qty_ar": "1 عود",
+          "optional": true
+        },
+        {
+          "name_en": "cardamom",
+          "name_ar": "هيل",
+          "qty_en": "5 pods",
+          "qty_ar": "5 حبات",
+          "optional": true
+        },
+        {
+          "name_en": "bay leaves",
+          "name_ar": "ورق الغار",
+          "qty_en": "2",
+          "qty_ar": "2",
+          "optional": true
+        },
+        {
+          "name_en": "saffron",
+          "name_ar": "زعفران",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "optional": true
+        },
+        {
+          "name_en": "ketchup",
+          "name_ar": "كاتشب",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "optional": true
+        },
+        {
+          "name_en": "chickpeas",
+          "name_ar": "حمص",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "optional": true
+        },
+        {
+          "name_en": "raisins",
+          "name_ar": "زبيب",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "optional": true
+        },
+        {
+          "name_en": "chili powder",
+          "name_ar": "مسحوق الفلفل الحار",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Soak the saffron in ½ cup of hot water. Wash the rice and soak it in water with the dried lime for 30 minutes, then drain.",
+        "Put the chicken in a pot with water, 1 onion, 2 cloves of garlic, the cinnamon, cardamom, bay leaves and salt. Boil until the chicken is tender, then take it out. Strain the stock and measure 4 cups, adding water if needed.",
+        "Mix half of the saffron water with the ketchup, 1 tsp of baharat and a little salt. Brush it over the chicken and roast the chicken in a hot oven until golden.",
+        "Tomato sauce: fry 2 crushed cloves of garlic in a little oil, add the tomato paste and 1 cup of water, then salt, pepper and chili if you like. Cook until thick.",
+        "Filling (optional): boil the chickpeas until soft. Fry the second onion, chopped, with the raisins until soft, then add the chickpeas, a pinch of baharat and salt.",
+        "Bring the stock to a boil with 1 tsp of baharat and salt. Add the drained rice and cook until little water is left. Lower the heat, put the chicken on the rice, pour the rest of the saffron water over it, cover and cook on very low heat for about 40 minutes (a flat metal plate under the pot helps).",
+        "Serve the rice on a big plate with the chicken and the filling on top, and the tomato sauce on the side."
+      ],
+      "steps_ar": [
+        "انقع الزعفران في نصف كوب ماء ساخن. اغسل الأرز وانقعه في الماء مع الليمون الأسود 30 دقيقة ثم صفّه.",
+        "ضع الدجاج في قدر مع الماء وبصلة وفصّي ثوم والقرفة والهيل وورق الغار والملح، واتركه حتى ينضج ثم أخرجه. صفِّ المرق وقِس منه 4 أكواب، وأضف ماءً إن لزم.",
+        "اخلط نصف ماء الزعفران مع الكاتشب وملعقة صغيرة من البهارات وقليل من الملح، وافرده على الدجاج، ثم حمّره في فرن حار حتى يصبح ذهبي اللون.",
+        "صلصة الطماطم: حمّر فصّي ثوم مهروسين في قليل من الزيت، وأضف معجون الطماطم وكوبًا من الماء ثم الملح والفلفل والشطة إن رغبت، واتركها حتى تثخن.",
+        "للحشوة (اختيارية): اسلق الحمص حتى يلين. حمّر البصلة الثانية المفرومة مع الزبيب حتى تذبل، ثم أضف الحمص ورشة بهارات والملح.",
+        "أغلِ المرق مع ملعقة صغيرة من البهارات والملح، وأضف الأرز المصفّى واتركه حتى يتبقى القليل من الماء. اخفض النار وضع الدجاج فوق الأرز واسكب فوقه باقي ماء الزعفران، ثم غطِّ القدر واتركه على نار هادئة جدًا نحو 40 دقيقة (ويساعد وضع قطعة معدنية مسطحة تحت القدر).",
+        "اسكب الأرز في طبق كبير، وضع الدجاج والحشوة فوقه، وقدّم صلصة الطماطم بجانبه."
+      ]
+    },
+    {
+      "id": "maglouba",
+      "name_en": "Maglouba (upside-down rice with eggplant and meat)",
+      "name_ar": "مقلوبة",
+      "cuisine": "gulf",
+      "time_minutes": 100,
+      "servings": 5,
+      "tags": [
+        "no-gluten"
+      ],
+      "image": "images/maglouba.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "rice",
+          "name_ar": "أرز",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "minced meat",
+          "name_ar": "لحم مفروم",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "eggplant",
+          "name_ar": "باذنجان",
+          "qty_en": "3",
+          "qty_ar": "3"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "baharat",
+          "name_ar": "بهارات خليجية",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "cinnamon",
+          "name_ar": "قرفة",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "for frying",
+          "qty_ar": "للقلي",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "4 cups",
+          "qty_ar": "4 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "pine nuts",
+          "name_ar": "صنوبر",
+          "qty_en": "⅓ cup",
+          "qty_ar": "⅓ كوب",
+          "optional": true
+        },
+        {
+          "name_en": "almonds",
+          "name_ar": "لوز",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Wash the rice, soak it in lukewarm water for 30 minutes and drain it.",
+        "Cut the eggplants into rounds about 1 cm thick. Fry them in oil until golden and drain them on paper.",
+        "Fry the chopped onion in the ghee, add the minced meat and stir on low heat until it is dry. Add ½ cup of water and cook until it dries again, then season with salt, pepper, baharat and cinnamon.",
+        "Line the base and the sides of a pot with the fried eggplant. Spread the meat on top, then the rice. Pour in 4 cups of boiling water slowly and carefully so the layers stay in place.",
+        "Cook until little water is left, then lower the heat, cover and cook for 40 minutes, on a flat metal plate if you have one.",
+        "Turn the pot upside down onto a big tray. Scatter toasted pine nuts and almonds on top and serve hot."
+      ],
+      "steps_ar": [
+        "اغسل الأرز وانقعه في ماء فاتر نصف ساعة ثم صفّه.",
+        "قطّع الباذنجان دوائر بسماكة 1 سم وحمّرها في الزيت، ثم ضعها على ورق مطبخ لتنشف.",
+        "حمّر البصل المفروم في السمن، وأضف اللحم المفروم وقلّبه على نار هادئة حتى يجف. أضف نصف كوب ماء واتركه حتى يجف مرة أخرى، ثم تبّله بالملح والفلفل والبهارات والقرفة.",
+        "رتّب شرائح الباذنجان في قاع القدر وعلى جوانبه، وافرد اللحم فوقها ثم الأرز. اسكب 4 أكواب ماء مغلي ببطء وحذر حتى لا تتغيّر الطبقات.",
+        "اتركه على النار حتى يتبقى القليل من الماء، ثم اخفض النار وغطِّ القدر واتركه 40 دقيقة، ويُفضّل فوق قطعة معدنية مسطحة.",
+        "اقلب القدر في صينية كبيرة، وانثر فوقه الصنوبر واللوز المحمّصين، وقدّمه ساخنًا."
+      ]
+    },
+    {
+      "id": "zubaidi-fish-rice",
+      "name_en": "Zubaidi fish with rice (metabaq zubaidi)",
+      "name_ar": "مطبق الزبيدي",
+      "cuisine": "gulf",
+      "time_minutes": 90,
+      "servings": 5,
+      "tags": [
+        "no-gluten"
+      ],
+      "image": "images/zubaidi-fish-rice.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "fish",
+          "name_ar": "سمك",
+          "qty_en": "2 medium",
+          "qty_ar": "2 متوسطة"
+        },
+        {
+          "name_en": "rice",
+          "name_ar": "أرز",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "dried lime",
+          "name_ar": "ليمون أسود مجفف",
+          "qty_en": "2 whole + 1½ tsp ground",
+          "qty_ar": "2 كاملة + 1½ ملعقة صغيرة مطحونة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "turmeric",
+          "name_ar": "كركم",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "cardamom",
+          "name_ar": "هيل",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "cumin",
+          "name_ar": "كمون",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "ground coriander",
+          "name_ar": "كزبرة مطحونة",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "raisins",
+          "name_ar": "زبيب",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "baharat",
+          "name_ar": "بهارات خليجية",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "for frying",
+          "qty_ar": "للقلي",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "4 cups",
+          "qty_ar": "4 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "tomato paste",
+          "name_ar": "معجون الطماطم",
+          "qty_en": "for the sauce",
+          "qty_ar": "للصلصة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Mix the pepper, ground dried lime, turmeric, cardamom, cumin and coriander together.",
+        "Clean the fish, rub it with salt and half of the spice mix, and keep it in the fridge for 1 hour. Fry it in oil until golden and drain it.",
+        "Wash the rice, soak it in lukewarm water for 30 minutes and drain it.",
+        "Fry 1 chopped onion in the ghee with the rest of the spice mix. Add ½ cup of rice and the 2 whole dried limes, place the fish on top, then add the rest of the rice. Pour in 4 cups of boiling water, add salt and cook on medium heat until little water is left.",
+        "Lower the heat, cover the pot and cook on a flat metal plate until the rice is dry.",
+        "Filling: cook 1 cup of chopped onion with the raisins until soft. Season with salt, ground dried lime and baharat, add 1 tbsp of oil and stir on low heat for 5 minutes.",
+        "Pour the rice on a serving plate, spoon the filling over it, put the fish on top and serve with a tomato sauce."
+      ],
+      "steps_ar": [
+        "اخلط الفلفل الأسود والليمون الأسود المطحون والكركم والهيل والكمون والكزبرة معًا.",
+        "نظّف السمك وتبّله بالملح ونصف خليط البهارات، واتركه في الثلاجة ساعة. حمّره في الزيت ثم صفّه.",
+        "اغسل الأرز وانقعه في ماء فاتر 30 دقيقة ثم صفّه.",
+        "حمّر بصلة مفرومة في السمن مع باقي خليط البهارات، ثم أضف نصف كوب أرز والليمونتين السوداوين كاملتين. رتّب السمك فوقها وأضف باقي الأرز، ثم اسكب 4 أكواب ماء مغلي مع الملح واتركه على نار متوسطة حتى يتبقى القليل من الماء.",
+        "اخفض النار وغطِّ القدر واتركه فوق قطعة معدنية مسطحة حتى ينشف الأرز.",
+        "للحشوة: اطبخ كوبًا من البصل المفروم مع الزبيب حتى يذبل، وتبّله بالملح والليمون الأسود المطحون والبهارات، ثم أضف ملعقة كبيرة من الزيت وقلّبه على نار هادئة 5 دقائق.",
+        "اسكب الأرز في طبق التقديم وزيّنه بالحشوة، وضع السمك فوقه وقدّمه مع صلصة الطماطم."
+      ]
+    },
+    {
+      "id": "molokhiya",
+      "name_en": "Molokhiya with chicken and rice",
+      "name_ar": "ملوخية بالدجاج والرز",
+      "cuisine": "gulf",
+      "time_minutes": 100,
+      "servings": 5,
+      "tags": [
+        "no-gluten"
+      ],
+      "image": "images/molokhiya.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "1 (about 800 g)",
+          "qty_ar": "1 (نحو 800 غرام)"
+        },
+        {
+          "name_en": "molokhiya",
+          "name_ar": "ملوخية",
+          "qty_en": "2½ cups chopped",
+          "qty_ar": "2½ كوب مفروم ناعم"
+        },
+        {
+          "name_en": "fresh coriander",
+          "name_ar": "كزبرة طازجة",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "ground coriander",
+          "name_ar": "كزبرة مطحونة",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "8 cloves",
+          "qty_ar": "8 فص",
+          "main": false
+        },
+        {
+          "name_en": "baharat",
+          "name_ar": "بهارات خليجية",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "olive oil",
+          "name_ar": "زيت زيتون",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "3",
+          "qty_ar": "3",
+          "main": false
+        },
+        {
+          "name_en": "cinnamon",
+          "name_ar": "قرفة",
+          "qty_en": "1 stick",
+          "qty_ar": "1 عود",
+          "main": false
+        },
+        {
+          "name_en": "cardamom",
+          "name_ar": "هيل",
+          "qty_en": "5 pods",
+          "qty_ar": "5 حبات",
+          "main": false
+        },
+        {
+          "name_en": "rice",
+          "name_ar": "أرز",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "for frying",
+          "qty_ar": "للقلي",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "4 cups",
+          "qty_ar": "4 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Cut the chicken into 8 pieces. Boil it in water with 1 onion, 2 cloves of garlic, the cinnamon, cardamom and salt until tender. Lift out the chicken, strain the stock and keep it.",
+        "Season the chicken with baharat and salt and fry it in oil until golden.",
+        "In a pot, fry the crushed garlic (6 cloves) with the fresh and ground coriander in the olive oil. Add about 3 cups of the stock and bring it to a boil.",
+        "Add the chopped molokhiya and boil for 5 minutes.",
+        "Rice: wash and soak the rice for 30 minutes, then boil it in plenty of salted water for 6 minutes and drain it. Fry 1 chopped onion in the ghee, add the rice, cover and cook on very low heat, on a flat metal plate, for 30 to 45 minutes.",
+        "Slice the last onion and fry it until brown. Serve the rice with the molokhiya, topped with the fried onion and the fried chicken."
+      ],
+      "steps_ar": [
+        "قطّع الدجاجة إلى 8 قطع واسلقها في ماء مع بصلة وفصّي ثوم والقرفة والهيل والملح حتى تنضج. أخرج الدجاج وصفِّ المرق واحتفظ به.",
+        "تبّل الدجاج بالبهارات والملح وحمّره في الزيت.",
+        "في قدر، حمّر الثوم المهروس (6 فصوص) مع الكزبرة الطازجة والمطحونة في زيت الزيتون. أضف نحو 3 أكواب من المرق واتركه حتى يغلي.",
+        "أضف الملوخية المفرومة واتركها تغلي 5 دقائق.",
+        "للأرز: اغسله وانقعه 30 دقيقة، ثم اسلقه في ماء كثير مع الملح 6 دقائق وصفّه. حمّر بصلة مفرومة في السمن وأضف الأرز، ثم غطِّ القدر واتركه على نار هادئة جدًا فوق قطعة معدنية مسطحة 30 إلى 45 دقيقة.",
+        "قطّع البصلة الأخيرة شرائح وحمّرها. قدّم الأرز مع الملوخية، وزيّنه بالبصل المحمّر والدجاج المقلي."
+      ]
+    },
+    {
+      "id": "chicken-kebab-rice",
+      "name_en": "Chicken kebab with rice",
+      "name_ar": "كباب الدجاج مع الرز",
+      "cuisine": "gulf",
+      "time_minutes": 70,
+      "servings": 4,
+      "tags": [],
+      "image": "images/chicken-kebab-rice.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "400 g, minced",
+          "qty_ar": "400 غرام مفروم"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "bread crumbs",
+          "name_ar": "بقسماط",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب"
+        },
+        {
+          "name_en": "cinnamon",
+          "name_ar": "قرفة",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "baharat",
+          "name_ar": "بهارات خليجية",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "rice",
+          "name_ar": "أرز",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "turmeric",
+          "name_ar": "كركم",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "4 cups",
+          "qty_ar": "4 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "for brushing",
+          "qty_ar": "للدهن",
+          "main": false
+        },
+        {
+          "name_en": "fresh basil",
+          "name_ar": "ريحان طازج",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "optional": true
+        },
+        {
+          "name_en": "green chili",
+          "name_ar": "فلفل أخضر حار",
+          "qty_en": "1 small",
+          "qty_ar": "1 صغيرة",
+          "optional": true
+        },
+        {
+          "name_en": "sumac",
+          "name_ar": "سماق",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "optional": true
+        },
+        {
+          "name_en": "stock cubes",
+          "name_ar": "مكعبات مرق",
+          "qty_en": "2",
+          "qty_ar": "2",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Mix all the kebab ingredients (minced chicken, half of the onion, basil, parsley, garlic, bread crumbs, chili, cinnamon, baharat, salt and pepper) into a smooth paste. Cover and chill for 30 minutes.",
+        "Divide the paste into 8 balls. Press each ball along a lightly oiled skewer to make a long kebab, brush with oil and grill over charcoal or in an electric grill until cooked through. Sprinkle with sumac.",
+        "Rice: wash the rice, soak it in lukewarm water for 30 minutes and drain it.",
+        "Fry the rest of the onion with the stock cubes and turmeric in the ghee. Add the water and salt and bring to a boil, then add the rice and cook on medium heat until little water is left.",
+        "Lower the heat, cover and cook for about 30 minutes, on a flat metal plate if you have one.",
+        "Serve the rice on a plate with the kebabs on top."
+      ],
+      "steps_ar": [
+        "اخلط مكونات الكباب (الدجاج المفروم ونصف البصلة والريحان والبقدونس والثوم والبقسماط والفلفل الأخضر والقرفة والبهارات والملح والفلفل) حتى تصبح عجينة متجانسة. غطِّها واتركها في الثلاجة نصف ساعة.",
+        "قسّم العجينة إلى 8 كور. اضغط كل كرة على سيخ مدهون بقليل من الزيت لتصبح بشكل أسطواني طويل، وادهنها بالزيت واشوها على الفحم أو الشواية الكهربائية حتى تنضج. رشّ عليها السماق.",
+        "للأرز: اغسله وانقعه في ماء فاتر 30 دقيقة ثم صفّه.",
+        "حمّر باقي البصل مع مكعبات المرق والكركم في السمن. أضف الماء والملح واتركه حتى يغلي، ثم أضف الأرز واتركه على نار متوسطة حتى يتبقى القليل من الماء.",
+        "اخفض النار وغطِّ القدر واتركه نحو 30 دقيقة، ويُفضّل فوق قطعة معدنية مسطحة.",
+        "اسكب الأرز في طبق التقديم وضع الكباب فوقه."
+      ]
+    },
+    {
+      "id": "macaroni-salad",
+      "name_en": "Macaroni salad",
+      "name_ar": "سلطة المعكرونة",
+      "cuisine": "gulf",
+      "time_minutes": 25,
+      "servings": 6,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy"
+      ],
+      "image": "images/macaroni-salad.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "pasta",
+          "name_ar": "معكرونة",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "celery",
+          "name_ar": "كرفس",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "dill",
+          "name_ar": "شبت",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "bell pepper",
+          "name_ar": "فلفل رومي",
+          "qty_en": "2 (1 green, 1 yellow)",
+          "qty_ar": "2 (أخضر وأصفر)"
+        },
+        {
+          "name_en": "sweet corn",
+          "name_ar": "ذرة حلوة",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب"
+        },
+        {
+          "name_en": "olives",
+          "name_ar": "زيتون",
+          "qty_en": "⅓ cup",
+          "qty_ar": "⅓ كوب",
+          "main": false
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "⅓ cup juice",
+          "qty_ar": "⅓ كوب عصير",
+          "main": false
+        },
+        {
+          "name_en": "vinegar",
+          "name_ar": "خل",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "olive oil",
+          "name_ar": "زيت زيتون",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "2 L",
+          "qty_ar": "2 لتر",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Boil the macaroni in plenty of water with 1 tbsp of oil and 1 tsp of salt for about 8 minutes. Drain and rinse with cold water.",
+        "Make the dressing by mixing the lemon juice with the olive oil, vinegar, salt and black pepper.",
+        "Chop the celery, parsley and dill, and slice the peppers and olives. Mix them with the corn and the macaroni.",
+        "Pour the dressing over the salad, mix well and serve cold."
+      ],
+      "steps_ar": [
+        "اسلق المعكرونة في ماء كثير مع ملعقة كبيرة من الزيت وملعقة صغيرة من الملح نحو 8 دقائق، ثم صفّها واشطفها بماء بارد.",
+        "حضّر الصلصة بخلط عصير الليمون مع زيت الزيتون والخل والملح والفلفل الأسود.",
+        "قطّع الكرفس والبقدونس والشبت، وشرّح الفلفل والزيتون. اخلطها مع الذرة والمعكرونة.",
+        "اسكب الصلصة على السلطة وقلّبها جيدًا وقدّمها باردة."
+      ]
+    },
+    {
+      "id": "potato-eggplant-salad",
+      "name_en": "Potato and eggplant salad",
+      "name_ar": "سلطة البطاطس والباذنجان",
+      "cuisine": "gulf",
+      "time_minutes": 35,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "no-dairy"
+      ],
+      "image": "images/potato-eggplant-salad.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "pita bread",
+          "name_ar": "خبز عربي",
+          "qty_en": "1 loaf (about 1 cup of cubes)",
+          "qty_ar": "1 رغيف (نحو كوب مكعبات)"
+        },
+        {
+          "name_en": "potato",
+          "name_ar": "بطاطس",
+          "qty_en": "1 medium",
+          "qty_ar": "1 متوسطة"
+        },
+        {
+          "name_en": "eggplant",
+          "name_ar": "باذنجان",
+          "qty_en": "1 small",
+          "qty_ar": "1 صغيرة"
+        },
+        {
+          "name_en": "green onion",
+          "name_ar": "بصل أخضر",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "sweet corn",
+          "name_ar": "ذرة حلوة",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "bell pepper",
+          "name_ar": "فلفل رومي",
+          "qty_en": "1 green",
+          "qty_ar": "1 أخضر",
+          "main": false
+        },
+        {
+          "name_en": "carrot",
+          "name_ar": "جزر",
+          "qty_en": "1 small",
+          "qty_ar": "1 صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "lettuce",
+          "name_ar": "خس",
+          "qty_en": "2 cups shredded",
+          "qty_ar": "2 كوب مقطع",
+          "main": false
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "mustard",
+          "name_ar": "خردل",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "mayonnaise",
+          "name_ar": "مايونيز",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "⅓ cup juice",
+          "qty_ar": "⅓ كوب عصير",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "for frying",
+          "qty_ar": "للقلي",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Cut the bread, potato and eggplant into small cubes. Fry the bread first in deep oil until crisp, then the potato, then the eggplant. Drain them all on paper.",
+        "Make the dressing by mixing the mayonnaise with the mustard, lemon juice, salt and pepper.",
+        "Mix the chopped green onion, corn, pepper, grated carrot, lettuce and parsley with the fried pieces.",
+        "Pour the dressing over, mix gently and serve straight away so the bread stays crisp."
+      ],
+      "steps_ar": [
+        "قطّع الخبز والبطاطس والباذنجان مكعبات صغيرة. حمّر الخبز أولًا في زيت غزير حتى يقرمش، ثم البطاطس، ثم الباذنجان، وصفّها كلها على ورق مطبخ.",
+        "حضّر الصلصة بخلط المايونيز مع الخردل وعصير الليمون والملح والفلفل.",
+        "اخلط البصل الأخضر المفروم والذرة والفلفل والجزر المبشور والخس والبقدونس مع القطع المقلية.",
+        "اسكب الصلصة وقلّب برفق وقدّمها فورًا حتى يبقى الخبز مقرمشًا."
+      ]
+    },
+    {
+      "id": "eggplant-zucchini-fatta",
+      "name_en": "Eggplant and zucchini fatta",
+      "name_ar": "فتة الباذنجان والكوسا",
+      "cuisine": "gulf",
+      "time_minutes": 100,
+      "servings": 6,
+      "tags": [],
+      "image": "images/eggplant-zucchini-fatta.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "pita bread",
+          "name_ar": "خبز عربي",
+          "qty_en": "1 loaf",
+          "qty_ar": "1 رغيف"
+        },
+        {
+          "name_en": "eggplant",
+          "name_ar": "باذنجان",
+          "qty_en": "6 baby",
+          "qty_ar": "6 صغيرة"
+        },
+        {
+          "name_en": "zucchini",
+          "name_ar": "كوسا",
+          "qty_en": "6 baby",
+          "qty_ar": "6 صغيرة"
+        },
+        {
+          "name_en": "minced meat",
+          "name_ar": "لحم مفروم",
+          "qty_en": "1½ cups",
+          "qty_ar": "1½ كوب"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "3",
+          "qty_ar": "3",
+          "main": false
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "8 cloves",
+          "qty_ar": "8 فص",
+          "main": false
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "pine nuts",
+          "name_ar": "صنوبر",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "tomato paste",
+          "name_ar": "معجون الطماطم",
+          "qty_en": "5 tbsp",
+          "qty_ar": "5 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "yogurt",
+          "name_ar": "زبادي",
+          "qty_en": "4 cups",
+          "qty_ar": "4 كوب"
+        },
+        {
+          "name_en": "tahina",
+          "name_ar": "طحينة",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "⅓ cup juice",
+          "qty_ar": "⅓ كوب عصير",
+          "main": false
+        },
+        {
+          "name_en": "baharat",
+          "name_ar": "بهارات خليجية",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "for frying",
+          "qty_ar": "للقلي",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "pomegranate molasses",
+          "name_ar": "دبس الرمان",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "optional": true
+        },
+        {
+          "name_en": "almonds",
+          "name_ar": "لوز",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Cut the bread into small cubes, fry them in deep oil until crisp, drain and spread them in a deep baking dish.",
+        "Fry 1 chopped onion and 2 cloves of garlic in 2 tbsp of ghee, add the minced meat and cook until dry. Add the pine nuts and season with salt and baharat.",
+        "Press the baby eggplants and zucchini until they soften. Cut off the tops, scoop out the flesh, fill them with the meat and close them with the tops. Fry them in oil until golden.",
+        "Sauce: fry 2 cloves of garlic in the rest of the ghee, add the tomato paste and stir for 1 minute. Add the water and the pomegranate molasses, and season with salt, pepper and baharat.",
+        "Add the stuffed vegetables to the sauce, bring to a boil, then lower the heat and cook until they are tender and the sauce has reduced. Pour it over the bread.",
+        "Mix the yogurt with the lemon juice, 4 cloves of garlic and the tahina, and pour it over the vegetables.",
+        "Slice the last 2 onions, fry them until brown and scatter them on top with the toasted almonds. Serve hot."
+      ],
+      "steps_ar": [
+        "قطّع الخبز مكعبات صغيرة وحمّرها في زيت غزير حتى تقرمش، ثم صفّها وافرشها في صينية عميقة.",
+        "حمّر بصلة مفرومة وفصّي ثوم في ملعقتين كبيرتين من السمن، وأضف اللحم المفروم واتركه حتى يجف. أضف الصنوبر وتبّله بالملح والبهارات.",
+        "اضغط الباذنجان والكوسا الصغيرة حتى تلين. اقطع رؤوسها وأخرج اللب واحشها بخليط اللحم وأغلق الفتحة بالرأس، ثم حمّرها في الزيت.",
+        "الصلصة: حمّر فصّي ثوم في باقي السمن، وأضف معجون الطماطم وقلّب دقيقة. أضف الماء ودبس الرمان وتبّلها بالملح والفلفل والبهارات.",
+        "أضف الخضار المحشية إلى الصلصة واتركها حتى تغلي، ثم اخفض النار حتى تنضج الخضار وتثخن الصلصة. اسكبها فوق الخبز.",
+        "اخلط الزبادي مع عصير الليمون و4 فصوص ثوم والطحينة، واسكبه فوق الخضار.",
+        "قطّع البصلتين الباقيتين شرائح وحمّرهما، وانثرهما فوقها مع اللوز المحمّص، وقدّمها ساخنة."
+      ]
+    },
+    {
+      "id": "chicken-legs",
+      "name_en": "Chicken legs (fried dough with chicken and potato)",
+      "name_ar": "أفخاذ الدجاج (عجينة محشوة ومقلية)",
+      "cuisine": "gulf",
+      "time_minutes": 90,
+      "servings": 6,
+      "tags": [],
+      "image": "images/chicken-legs.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "flour",
+          "name_ar": "دقيق",
+          "qty_en": "3 cups",
+          "qty_ar": "3 كوب"
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "¼ cup + oil for deep frying",
+          "qty_ar": "¼ كوب + زيت للقلي",
+          "main": false
+        },
+        {
+          "name_en": "baking powder",
+          "name_ar": "بيكنج باودر",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        },
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "1 boiled and chopped",
+          "qty_ar": "1 مسلوقة ومفرومة"
+        },
+        {
+          "name_en": "carrot",
+          "name_ar": "جزر",
+          "qty_en": "1 cup chopped",
+          "qty_ar": "1 كوب مفروم",
+          "main": false
+        },
+        {
+          "name_en": "potato",
+          "name_ar": "بطاطس",
+          "qty_en": "3 (1 cup chopped + 2 boiled)",
+          "qty_ar": "3 (كوب مفروم + 2 مسلوقة)"
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "turmeric",
+          "name_ar": "كركم",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "bread crumbs",
+          "name_ar": "بقسماط",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب"
+        },
+        {
+          "name_en": "milk",
+          "name_ar": "حليب",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "egg",
+          "name_ar": "بيض",
+          "qty_en": "1",
+          "qty_ar": "1"
+        }
+      ],
+      "steps_en": [
+        "Mix the flour with the baking powder, add the oil and water and knead until the dough is smooth. Cover and rest it.",
+        "Filling: heat the ghee, add the finely chopped carrot and 1 chopped potato and stir until tender. Add the chicken and parsley, season with salt, pepper and turmeric and cook for 5 minutes.",
+        "Cut the 2 boiled potatoes into long sticks.",
+        "Divide the dough into small balls and flatten each one thinly. Put an egg-sized scoop of filling in the middle, push a potato stick into the centre, close the dough around it and shape it like a chicken leg.",
+        "Whisk the egg with the milk. Dip each piece in it, then roll it in the bread crumbs.",
+        "Fry in hot deep oil over medium heat until golden. Serve hot."
+      ],
+      "steps_ar": [
+        "اخلط الطحين مع البيكنج باودر وأضف الزيت والماء، واعجنها جيدًا حتى تصبح العجينة ناعمة. غطِّها واتركها ترتاح.",
+        "الحشوة: سخّن السمن وأضف الجزر المفروم ناعمًا وبطاطس مفرومة وقلّبها حتى تلين. أضف الدجاج والبقدونس وتبّلها بالملح والفلفل والكركم واتركها 5 دقائق.",
+        "قطّع البطاطس المسلوقة (حبتين) أصابع طويلة.",
+        "قسّم العجينة إلى كرات صغيرة وافرد كل كرة بسماكة رقيقة. ضع في الوسط حشوة بحجم بيضة، وادفع إصبع بطاطس في المنتصف، ثم أغلق العجينة حولها وشكّلها على هيئة فخذ دجاج.",
+        "اخفق البيضة مع الحليب. اغمس كل قطعة فيها ثم قلّبها في البقسماط.",
+        "اقلها في زيت غزير ساخن على نار متوسطة حتى تحمرّ، وقدّمها ساخنة."
+      ]
+    },
+    {
+      "id": "chicken-potato-casserole",
+      "name_en": "Chicken and potato casserole",
+      "name_ar": "صينية البطاطس والدجاج",
+      "cuisine": "gulf",
+      "time_minutes": 75,
+      "servings": 6,
+      "tags": [],
+      "image": "images/chicken-potato-casserole.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "1 boiled and chopped",
+          "qty_ar": "1 مسلوقة ومفرومة"
+        },
+        {
+          "name_en": "potato",
+          "name_ar": "بطاطس",
+          "qty_en": "1 kg, boiled and mashed",
+          "qty_ar": "1 كغ مسلوقة ومهروسة"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1 large",
+          "qty_ar": "1 كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "6 tbsp",
+          "qty_ar": "6 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "milk",
+          "name_ar": "حليب",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب"
+        },
+        {
+          "name_en": "cheese",
+          "name_ar": "جبنة",
+          "qty_en": "½ cup grated",
+          "qty_ar": "½ كوب مبشورة"
+        },
+        {
+          "name_en": "cream",
+          "name_ar": "قشطة",
+          "qty_en": "1 small jar (170 g)",
+          "qty_ar": "1 علبة صغيرة (170 غرام)",
+          "main": false
+        },
+        {
+          "name_en": "bread crumbs",
+          "name_ar": "بقسماط",
+          "qty_en": "⅓ cup",
+          "qty_ar": "⅓ كوب",
+          "main": false
+        },
+        {
+          "name_en": "flour",
+          "name_ar": "دقيق",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة"
+        },
+        {
+          "name_en": "garlic powder",
+          "name_ar": "مسحوق الثوم",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "cinnamon",
+          "name_ar": "قرفة",
+          "qty_en": "1 pinch",
+          "qty_ar": "1 رشة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Boil the chicken in salted water until tender. Shred it and keep 2 cups of the broth.",
+        "Fry the chopped onion in the oil for 2 minutes, add the chicken and season with salt, pepper and cinnamon.",
+        "Mash the hot potatoes with 4 tbsp of the ghee and the milk, stirring over low heat until smooth.",
+        "White sauce: stir the flour with the remaining 2 tbsp of ghee on low heat for 2 minutes. Add the 2 cups of broth and stir until thick. Season with salt, pepper and garlic powder, then stir in the cream. Add the chicken and mix for 2 minutes.",
+        "Spread the chicken mixture in a greased baking dish, cover it with the mashed potato, and sprinkle the cheese and bread crumbs on top.",
+        "Bake in a hot oven until the top is golden. Serve hot."
+      ],
+      "steps_ar": [
+        "اسلق الدجاج في ماء مملّح حتى ينضج. فرّمه واحتفظ بكوبين من المرق.",
+        "حمّر البصل المفروم في الزيت دقيقتين، وأضف الدجاج وتبّله بالملح والفلفل والقرفة.",
+        "اهرس البطاطس وهي ساخنة مع 4 ملاعق كبيرة من السمن والحليب، وحرّكها على نار هادئة حتى تصبح ناعمة.",
+        "الصلصة البيضاء: حرّك الطحين مع ملعقتين كبيرتين من السمن على نار هادئة دقيقتين. أضف كوبين من المرق وحرّك حتى تثخن. تبّلها بالملح والفلفل ومسحوق الثوم ثم أضف القشطة. أضف الدجاج وقلّب دقيقتين.",
+        "افرد خليط الدجاج في صينية فرن مدهونة، وغطِّه بالبطاطس المهروسة، ثم رش الجبنة والبقسماط فوقها.",
+        "ادخلها فرنًا حارًا حتى يحمرّ الوجه، وقدّمها ساخنة."
+      ]
+    },
+    {
+      "id": "dates-digestive",
+      "name_en": "Dates stuffed with digestive biscuit",
+      "name_ar": "تمر محشي بالدايجستف",
+      "cuisine": "gulf",
+      "time_minutes": 15,
+      "servings": 6,
+      "tags": [
+        "vegetarian"
+      ],
+      "image": "images/dates-digestive.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "dates",
+          "name_ar": "تمر",
+          "qty_en": "as needed",
+          "qty_ar": "حسب الحاجة"
+        },
+        {
+          "name_en": "digestive biscuits",
+          "name_ar": "بسكويت دايجستف",
+          "qty_en": "1 pack (100 g)",
+          "qty_ar": "1 باكيت (100 غرام)"
+        },
+        {
+          "name_en": "tahina",
+          "name_ar": "طحينة",
+          "qty_en": "9 tbsp",
+          "qty_ar": "9 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "pistachio",
+          "name_ar": "فستق",
+          "qty_en": "crushed, for topping",
+          "qty_ar": "مطحون، للتزيين",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Crush the biscuits very finely, then mix them with the tahina into a smooth paste.",
+        "Slit the dates along one side and remove the stones.",
+        "Fill each date with some of the biscuit paste and sprinkle crushed pistachio on top.",
+        "Serve with Arabic coffee."
+      ],
+      "steps_ar": [
+        "اطحن البسكويت ناعمًا جدًا ثم اخلطه مع الطحينة حتى تتكوّن عجينة متجانسة.",
+        "شقّ حبات التمر من جانب واحد وأخرج النوى.",
+        "احشُ كل حبة تمر بقليل من عجينة البسكويت وانثر فوقها الفستق المطحون.",
+        "قدّمه مع القهوة العربية."
+      ]
+    },
+    {
+      "id": "vermicelli-halwa",
+      "name_en": "Vermicelli halwa",
+      "name_ar": "حلوى الشعرية",
+      "cuisine": "gulf",
+      "time_minutes": 25,
+      "servings": 6,
+      "tags": [
+        "vegetarian"
+      ],
+      "image": "images/vermicelli-halwa.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "vermicelli",
+          "name_ar": "شعيرية",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "ghee",
+          "name_ar": "سمن",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب"
+        },
+        {
+          "name_en": "sugar",
+          "name_ar": "سكر",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب"
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        },
+        {
+          "name_en": "cardamom",
+          "name_ar": "هيل",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "saffron",
+          "name_ar": "زعفران",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "rose water",
+          "name_ar": "ماء ورد",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "pistachio",
+          "name_ar": "فستق",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "almonds",
+          "name_ar": "لوز",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "cashews",
+          "name_ar": "كاجو",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Put the ghee and sugar in a pot and cook on medium heat, stirring all the time, until the sugar melts and turns golden.",
+        "Add the vermicelli and stir for 1 minute. Add the water, cardamom, saffron and rose water.",
+        "Cook, stirring, until the vermicelli is tender and the liquid has dried up.",
+        "Stir in the toasted nuts and serve hot."
+      ],
+      "steps_ar": [
+        "ضع السمن والسكر على نار متوسطة مع التحريك المستمر حتى يذوب السكر تمامًا ويصبح ذهبي اللون.",
+        "أضف الشعرية وقلّب دقيقة، ثم أضف الماء والهيل والزعفران وماء الورد.",
+        "اتركها على النار مع التحريك حتى تنضج الشعرية وينشف الماء.",
+        "أضف المكسرات المحمّصة وقلّب جيدًا، وقدّمها ساخنة."
+      ]
+    },
+    {
+      "id": "pistachio-cookies",
+      "name_en": "Pistachio cookies (ghraiba)",
+      "name_ar": "غريبة الفستق",
+      "cuisine": "gulf",
+      "time_minutes": 40,
+      "servings": 12,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy"
+      ],
+      "image": "images/pistachio-cookies.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "flour",
+          "name_ar": "دقيق",
+          "qty_en": "2¼ cups",
+          "qty_ar": "2¼ كوب"
+        },
+        {
+          "name_en": "pistachio",
+          "name_ar": "فستق",
+          "qty_en": "2¼ cups, crushed",
+          "qty_ar": "2¼ كوب مفروم"
+        },
+        {
+          "name_en": "sugar",
+          "name_ar": "سكر",
+          "qty_en": "1¼ cups, powdered",
+          "qty_ar": "1¼ كوب ناعم"
+        },
+        {
+          "name_en": "cardamom",
+          "name_ar": "هيل",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Heat the oven to a moderate temperature (about 175 °C).",
+        "Sift the flour and sugar into a bowl. Add the crushed pistachio, the cardamom and the oil, and knead into a smooth dough.",
+        "Divide the dough into small balls and shape each one with a cookie mould (or press lightly with a fork). Place them on an ungreased tray.",
+        "Bake until golden, then leave the cookies to cool completely on the tray. Serve with Arabic coffee."
+      ],
+      "steps_ar": [
+        "سخّن الفرن على حرارة متوسطة (نحو 175 درجة مئوية).",
+        "اغربل الطحين والسكر في وعاء. أضف الفستق المفروم والهيل والزيت، واعجنها حتى تصبح العجينة متجانسة.",
+        "قسّم العجينة إلى كرات صغيرة وشكّل كل كرة بقالب الغريبة (أو اضغطها بشوكة). رتّبها في صينية غير مدهونة.",
+        "اخبزها حتى تحمرّ، واتركها تبرد تمامًا في الصينية. قدّمها مع القهوة العربية."
+      ]
+    },
+    {
+      "id": "toast-pizza",
+      "name_en": "Toast pizza",
+      "name_ar": "بيتزا التوست",
+      "cuisine": "italian",
+      "time_minutes": 25,
+      "servings": 3,
+      "tags": [
+        "vegetarian"
+      ],
+      "image": "images/toast-pizza.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "sliced bread",
+          "name_ar": "خبز توست",
+          "qty_en": "6 slices",
+          "qty_ar": "6 شرائح"
+        },
+        {
+          "name_en": "tomato paste",
+          "name_ar": "معجون الطماطم",
+          "qty_en": "6 tbsp",
+          "qty_ar": "6 ملعقة كبيرة"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "dried oregano",
+          "name_ar": "أوريجانو مجفف",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "bell pepper",
+          "name_ar": "فلفل رومي",
+          "qty_en": "1 green",
+          "qty_ar": "1 أخضر",
+          "main": false
+        },
+        {
+          "name_en": "olives",
+          "name_ar": "زيتون",
+          "qty_en": "¼ cup sliced",
+          "qty_ar": "¼ كوب شرائح",
+          "main": false
+        },
+        {
+          "name_en": "mushrooms",
+          "name_ar": "فطر",
+          "qty_en": "½ cup sliced",
+          "qty_ar": "½ كوب شرائح",
+          "main": false
+        },
+        {
+          "name_en": "cheese",
+          "name_ar": "جبنة",
+          "qty_en": "1 cup grated mozzarella",
+          "qty_ar": "1 كوب موزاريلا مبشورة"
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Brush the bread slices with oil and arrange them on a baking tray.",
+        "Sauce: fry the crushed garlic in a little oil, add the tomato paste and stir. Season with salt and oregano, add the water and simmer until thick.",
+        "Spoon about 1 tbsp of sauce onto each slice. Top with the mushrooms, olives, pepper and cheese.",
+        "Bake in a moderate oven until the bread is golden and the cheese has melted. Serve hot."
+      ],
+      "steps_ar": [
+        "ادهن شرائح التوست بالزيت ورتّبها في صينية.",
+        "الصلصة: حمّر الثوم المهروس في قليل من الزيت وأضف معجون الطماطم وقلّب. تبّلها بالملح والأوريجانو وأضف الماء واتركها حتى تثخن.",
+        "ضع نحو ملعقة كبيرة من الصلصة على كل شريحة، ثم وزّع عليها الفطر والزيتون والفلفل والجبنة.",
+        "أدخلها فرنًا متوسط الحرارة حتى يحمرّ الخبز وتذوب الجبنة، وقدّمها ساخنة."
+      ]
+    },
+    {
+      "id": "turkey-sandwich",
+      "name_en": "Turkey sandwich",
+      "name_ar": "ساندويش الديك الرومي",
+      "cuisine": "american",
+      "time_minutes": 10,
+      "servings": 2,
+      "tags": [],
+      "image": "images/turkey-sandwich.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "sliced bread",
+          "name_ar": "خبز توست",
+          "qty_en": "4 slices",
+          "qty_ar": "4 شرائح"
+        },
+        {
+          "name_en": "turkey slices",
+          "name_ar": "شرائح ديك رومي",
+          "qty_en": "4 slices",
+          "qty_ar": "4 شرائح"
+        },
+        {
+          "name_en": "cheese",
+          "name_ar": "جبنة",
+          "qty_en": "2 slices",
+          "qty_ar": "2 شريحة"
+        },
+        {
+          "name_en": "butter",
+          "name_ar": "زبدة",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "lettuce",
+          "name_ar": "خس",
+          "qty_en": "2 leaves",
+          "qty_ar": "2 ورقة",
+          "main": false
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "main": false
+        },
+        {
+          "name_en": "olives",
+          "name_ar": "زيتون",
+          "qty_en": "to serve",
+          "qty_ar": "للتقديم",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Spread the bread slices with butter and toast them in the oven until golden.",
+        "Layer lettuce, turkey, cheese and tomato on 2 of the slices.",
+        "Cover with the other toasted slices and serve with olives."
+      ],
+      "steps_ar": [
+        "ادهن شرائح الخبز بالزبدة وحمّصها في الفرن حتى تصبح ذهبية.",
+        "رتّب الخس والديك الرومي والجبن والطماطم فوق شريحتين من الخبز.",
+        "غطِّها بشريحتي الخبز المحمّص الباقيتين وقدّمها مع الزيتون."
+      ]
+    },
+    {
+      "id": "chicken-shawarma",
+      "name_en": "Chicken shawarma sandwich",
+      "name_ar": "شاورما الدجاج",
+      "cuisine": "gulf",
+      "time_minutes": 60,
+      "servings": 4,
+      "tags": [
+        "no-dairy"
+      ],
+      "image": "images/chicken-shawarma.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "500 g, thinly sliced",
+          "qty_ar": "500 غرام شرائح رقيقة"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "2",
+          "qty_ar": "2",
+          "main": false
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "main": false
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "4 cloves",
+          "qty_ar": "4 فص",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "4 tbsp",
+          "qty_ar": "4 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "vinegar",
+          "name_ar": "خل",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "⅓ cup juice + 2 tbsp for the sauce",
+          "qty_ar": "⅓ كوب عصير + ملعقتان للصلصة",
+          "main": false
+        },
+        {
+          "name_en": "sumac",
+          "name_ar": "سماق",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "pita bread",
+          "name_ar": "خبز عربي",
+          "qty_en": "4 loaves",
+          "qty_ar": "4 أرغفة"
+        },
+        {
+          "name_en": "tahina",
+          "name_ar": "طحينة",
+          "qty_en": "⅓ cup",
+          "qty_ar": "⅓ كوب",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Mix the chicken with the crushed garlic, oil, ⅓ cup of lemon juice, vinegar, salt and pepper. Keep it in the fridge for 30 minutes.",
+        "Spread the chicken on a baking tray and bake in a hot oven until dry and cooked through.",
+        "Tahina sauce: whisk the tahina with the water and 2 tbsp of lemon juice until smooth.",
+        "Slice the onions and chop the parsley. Mix them with the chicken and the sumac.",
+        "Fill the bread with the chicken, drizzle about 2 tbsp of tahina sauce over each one and serve hot."
+      ],
+      "steps_ar": [
+        "اخلط الدجاج مع الثوم المهروس والزيت و⅓ كوب من عصير الليمون والخل والملح والفلفل، واتركه في الثلاجة نصف ساعة.",
+        "افرد الدجاج في صينية وأدخله فرنًا حارًا حتى ينضج وينشف.",
+        "صلصة الطحينة: اخفق الطحينة مع الماء وملعقتين كبيرتين من عصير الليمون حتى تصبح ناعمة.",
+        "قطّع البصل شرائح وافرم البقدونس، واخلطهما مع الدجاج والسماق.",
+        "احشُ الخبز بالدجاج، وضع على كل ساندويش نحو ملعقتين كبيرتين من صلصة الطحينة، وقدّمه ساخنًا."
+      ]
+    },
+    {
+      "id": "spaghetti-meat-sauce",
+      "name_en": "Spaghetti with meat sauce",
+      "name_ar": "سباغيتي باللحم",
+      "cuisine": "italian",
+      "time_minutes": 50,
+      "servings": 4,
+      "tags": [],
+      "image": "images/spaghetti-meat-sauce.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "pasta",
+          "name_ar": "معكرونة",
+          "qty_en": "250 g",
+          "qty_ar": "250 غرام"
+        },
+        {
+          "name_en": "minced meat",
+          "name_ar": "لحم مفروم",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1 small",
+          "qty_ar": "1 صغيرة"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "3 cloves",
+          "qty_ar": "3 فص",
+          "main": false
+        },
+        {
+          "name_en": "tomato paste",
+          "name_ar": "معجون الطماطم",
+          "qty_en": "5 tbsp",
+          "qty_ar": "5 ملعقة كبيرة"
+        },
+        {
+          "name_en": "dried oregano",
+          "name_ar": "أوريجانو مجفف",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "cheese",
+          "name_ar": "جبنة",
+          "qty_en": "2 tbsp grated parmesan",
+          "qty_ar": "2 ملعقة كبيرة بارميزان مبشور",
+          "main": false
+        },
+        {
+          "name_en": "baharat",
+          "name_ar": "بهارات خليجية",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "3 cups",
+          "qty_ar": "3 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "ketchup",
+          "name_ar": "كاتشب",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Boil the spaghetti in salted water with 1 tbsp of oil for about 8 minutes, then drain.",
+        "Cook the minced meat in a pan on low heat until its juices have evaporated. Add 1 cup of water and cook on medium heat until it is absorbed.",
+        "In another pan, heat the oil and fry the chopped onion and garlic until soft. Add the meat, salt, pepper and baharat.",
+        "Stir in the tomato paste, ketchup, oregano and 2 cups of water. Bring to a boil, then simmer on low heat for 30 minutes.",
+        "Put the spaghetti on plates, spoon the meat sauce over it and sprinkle with parmesan."
+      ],
+      "steps_ar": [
+        "اسلق السباغيتي في ماء مملّح مع ملعقة كبيرة من الزيت نحو 8 دقائق ثم صفّها.",
+        "ضع اللحم المفروم في مقلاة على نار هادئة حتى يتبخر ماؤه. أضف كوبًا من الماء واتركه على نار متوسطة حتى يمتصه.",
+        "في مقلاة أخرى سخّن الزيت وحمّر البصل المفروم والثوم حتى يذبلا. أضف اللحم والملح والفلفل والبهارات.",
+        "أضف معجون الطماطم والكاتشب والأوريجانو وكوبين من الماء. اتركها حتى تغلي ثم على نار هادئة 30 دقيقة.",
+        "ضع السباغيتي في الأطباق وغطّها بصلصة اللحم ورش عليها البارميزان."
+      ]
+    },
+    {
+      "id": "spinach-pastries",
+      "name_en": "Spinach pastries (fatayer)",
+      "name_ar": "فطائر السبانخ",
+      "cuisine": "gulf",
+      "time_minutes": 100,
+      "servings": 6,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy"
+      ],
+      "image": "images/spinach-pastries.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "flour",
+          "name_ar": "دقيق",
+          "qty_en": "4 cups",
+          "qty_ar": "4 كوب"
+        },
+        {
+          "name_en": "sugar",
+          "name_ar": "سكر",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "yeast",
+          "name_ar": "خميرة",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة"
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        },
+        {
+          "name_en": "spinach",
+          "name_ar": "سبانخ",
+          "qty_en": "2 cups frozen",
+          "qty_ar": "2 كوب مجمّد"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "½ cup chopped",
+          "qty_ar": "½ كوب مفروم"
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "¼ cup juice",
+          "qty_ar": "¼ كوب عصير",
+          "main": false
+        },
+        {
+          "name_en": "olive oil",
+          "name_ar": "زيت زيتون",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "sumac",
+          "name_ar": "سماق",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Filling: thaw the spinach and squeeze out the water. Mix it with the onion, lemon juice, olive oil, sumac and salt. Leave it for 30 minutes and drain it again.",
+        "Dough: mix the flour, sugar, yeast and salt. Add the oil and water and knead until smooth. Cover and leave it until it doubles in size.",
+        "Divide the dough into equal small balls and roll each one out on a floured surface.",
+        "Put 1 tbsp of filling in the middle of each round and fold the dough into a triangle, pinching the edges well.",
+        "Bake in a moderate oven until golden brown."
+      ],
+      "steps_ar": [
+        "الحشوة: ذوّب السبانخ المجمدة واعصرها من الماء. اخلطها مع البصل وعصير الليمون وزيت الزيتون والسماق والملح، واتركها 30 دقيقة ثم صفّها مرة أخرى.",
+        "العجينة: اخلط الطحين والسكر والخميرة والملح، وأضف الزيت والماء واعجنها حتى تصبح ناعمة. غطِّها واتركها حتى يتضاعف حجمها.",
+        "قسّم العجينة إلى كرات صغيرة متساوية وافرد كل كرة على سطح مرشوش بالطحين.",
+        "ضع ملعقة كبيرة من الحشوة في وسط كل دائرة واطوِ العجينة على شكل مثلث، وأغلق الأطراف جيدًا.",
+        "اخبزها في فرن متوسط الحرارة حتى تحمرّ."
+      ]
+    },
+    {
+      "id": "okra-tashreeba",
+      "name_en": "Okra stew over bread (tashreebat bamia)",
+      "name_ar": "تشريبة مرق البامية",
+      "cuisine": "gulf",
+      "time_minutes": 130,
+      "servings": 5,
+      "tags": [
+        "no-dairy"
+      ],
+      "image": "images/okra-tashreeba.svg",
+      "sample": false,
+      "ingredients": [
+        {
+          "name_en": "lamb",
+          "name_ar": "لحم ضأن",
+          "qty_en": "1 kg, with bones",
+          "qty_ar": "1 كغ بالعظم"
+        },
+        {
+          "name_en": "okra",
+          "name_ar": "بامية",
+          "qty_en": "250 g",
+          "qty_ar": "250 غرام"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1 cup chopped",
+          "qty_ar": "1 كوب مفروم"
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "4",
+          "qty_ar": "4",
+          "main": false
+        },
+        {
+          "name_en": "tomato paste",
+          "name_ar": "معجون الطماطم",
+          "qty_en": "6 tbsp",
+          "qty_ar": "6 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "tamarind",
+          "name_ar": "تمر هندي",
+          "qty_en": "¼ cup juice",
+          "qty_ar": "¼ كوب عصير",
+          "main": false
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "1 bulb",
+          "qty_ar": "1 رأس",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "turmeric",
+          "name_ar": "كركم",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "pita bread",
+          "name_ar": "خبز عربي",
+          "qty_en": "4 thin loaves",
+          "qty_ar": "4 أرغفة رقيقة"
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "6 cups",
+          "qty_ar": "6 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Boil the meat for 5 minutes, then throw away the water. Add fresh water and cook until the meat is slightly tender. Drain it and keep the broth.",
+        "Fry the onion in the oil, add the meat and stir for 15 minutes. Season with salt and turmeric.",
+        "Add the chopped tomatoes, the tomato paste, the broth, the okra, the tamarind juice, the garlic and some hot water. Cook on low heat until the meat is tender.",
+        "Tear the bread into small pieces in a deep dish. Pour the broth over it until the bread has absorbed it.",
+        "Put the meat and okra on top and serve hot."
+      ],
+      "steps_ar": [
+        "اسلق اللحم 5 دقائق ثم ارمِ الماء. أضف ماءً جديدًا واتركه حتى يلين اللحم قليلًا، ثم صفّه واحتفظ بالمرق.",
+        "حمّر البصل في الزيت وأضف اللحم وقلّبه 15 دقيقة. تبّله بالملح والكركم.",
+        "أضف الطماطم المقطعة ومعجون الطماطم والمرق والبامية وعصير التمر الهندي والثوم وقليلًا من الماء الساخن. اتركه على نار هادئة حتى ينضج اللحم.",
+        "قطّع الخبز قطعًا صغيرة في طبق عميق. اسكب عليه المرق حتى يمتصه الخبز.",
+        "ضع اللحم والبامية فوقه وقدّمه ساخنًا."
+      ]
+    },
+    {
+      "id": "balaleet",
+      "name_en": "Balaleet (sweet vermicelli with omelette)",
+      "name_ar": "بلاليط",
+      "cuisine": "bahraini",
+      "time_minutes": 25,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "no-dairy"
+      ],
+      "image": "images/balaleet.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "vermicelli",
+          "name_ar": "شعيرية",
+          "qty_en": "200 g",
+          "qty_ar": "200 غرام"
+        },
+        {
+          "name_en": "sugar",
+          "name_ar": "سكر",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب"
+        },
+        {
+          "name_en": "egg",
+          "name_ar": "بيض",
+          "qty_en": "4",
+          "qty_ar": "4"
+        },
+        {
+          "name_en": "cardamom",
+          "name_ar": "هيل",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "1 pinch",
+          "qty_ar": "1 رشة",
+          "main": false
+        },
+        {
+          "name_en": "saffron",
+          "name_ar": "زعفران",
+          "qty_en": "1 pinch",
+          "qty_ar": "1 رشة",
+          "optional": true
+        },
+        {
+          "name_en": "rose water",
+          "name_ar": "ماء ورد",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "If you have saffron, soak a pinch of it in 2 tablespoons of warm water.",
+        "Heat 2 tablespoons of oil in a wide pan. Break the vermicelli into small pieces and fry it over medium heat, stirring all the time, until golden brown.",
+        "Add the water, sugar, cardamom, the saffron water and a pinch of salt. Bring to a boil, then lower the heat, cover and cook for about 10 minutes, until the vermicelli is soft and the liquid is absorbed.",
+        "Stir in the rose water if you have it, then leave the pan covered for 5 minutes.",
+        "Beat the eggs with a pinch of salt. Heat the remaining oil in a non-stick pan and pour in the eggs in a thin layer. Cook until just set, without flipping.",
+        "Serve the vermicelli on a plate with the omelette on top."
+      ],
+      "steps_ar": [
+        "إذا توفر لديك الزعفران، انقع رشة منه في ملعقتين كبيرتين من الماء الدافئ.",
+        "سخّن ملعقتين كبيرتين من الزيت في مقلاة واسعة. كسّر الشعيرية إلى قطع صغيرة وقلّبها على نار متوسطة باستمرار حتى يصبح لونها ذهبيًا.",
+        "أضف الماء والسكر والهيل وماء الزعفران ورشة ملح. اتركه يغلي، ثم اخفض النار وغطِّ المقلاة واتركها نحو 10 دقائق حتى تنضج الشعيرية ويتشرب الماء.",
+        "أضف ماء الورد إذا توفر، ثم اترك المقلاة مغطاة 5 دقائق.",
+        "اخفق البيض مع رشة ملح. سخّن بقية الزيت في مقلاة غير لاصقة وصبّ البيض طبقة رقيقة، واتركه حتى يتماسك دون أن تقلبه.",
+        "قدّم الشعيرية في طبق وضع العجة فوقها."
+      ]
+    },
+    {
+      "id": "shakshuka",
+      "name_en": "Shakshuka (eggs in tomato sauce)",
+      "name_ar": "شكشوكة",
+      "cuisine": "gulf",
+      "time_minutes": 30,
+      "servings": 3,
+      "tags": [
+        "vegetarian",
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/shakshuka.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "egg",
+          "name_ar": "بيض",
+          "qty_en": "4",
+          "qty_ar": "4"
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "4",
+          "qty_ar": "4"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "tomato paste",
+          "name_ar": "معجون الطماطم",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "cumin",
+          "name_ar": "كمون",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "bell pepper",
+          "name_ar": "فلفل رومي",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "optional": true
+        },
+        {
+          "name_en": "green chili",
+          "name_ar": "فلفل أخضر حار",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "optional": true
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Heat the oil in a wide pan over medium heat. Cook the chopped onion for 5 minutes until soft. If you use bell pepper or chili, add them now.",
+        "Add the garlic, cumin and tomato paste and stir for 1 minute.",
+        "Add the chopped tomatoes, salt and pepper. Cook for 12 to 15 minutes, stirring now and then, until the sauce is thick.",
+        "Make 4 small wells in the sauce and crack an egg into each one.",
+        "Cover and cook on low heat for 5 to 7 minutes, until the whites are set but the yolks are still soft (cook longer if you like firm yolks).",
+        "Sprinkle with parsley and serve hot from the pan with rice or bread (gluten-free bread if needed)."
+      ],
+      "steps_ar": [
+        "سخّن الزيت في مقلاة واسعة على نار متوسطة، وقلّب البصل المفروم 5 دقائق حتى يذبل. إذا استخدمت الفلفل الرومي أو الحار فأضفه الآن.",
+        "أضف الثوم والكمون ومعجون الطماطم وحرّك دقيقة واحدة.",
+        "أضف الطماطم المقطعة والملح والفلفل الأسود، واتركها 12 إلى 15 دقيقة مع التحريك من وقت لآخر حتى تثخن الصلصة.",
+        "اصنع 4 حفر صغيرة في الصلصة واكسر بيضة في كل حفرة.",
+        "غطِّ المقلاة واتركها على نار هادئة من 5 إلى 7 دقائق حتى يتماسك البياض وتبقى الصفار طرية (أو أطول إذا أحببت الصفار متماسكًا).",
+        "رشّ البقدونس وقدّمها ساخنة في المقلاة مع الأرز أو الخبز (خبز خالٍ من الغلوتين إذا لزم)."
+      ]
+    },
+    {
+      "id": "red-lentil-soup",
+      "name_en": "Red lentil soup (shorbat adas)",
+      "name_ar": "شوربة العدس",
+      "cuisine": "gulf",
+      "time_minutes": 35,
+      "servings": 4,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/red-lentil-soup.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "red lentils",
+          "name_ar": "عدس أحمر",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "carrot",
+          "name_ar": "جزر",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "cumin",
+          "name_ar": "كمون",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "turmeric",
+          "name_ar": "كركم",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "5 cups",
+          "qty_ar": "5 كوب",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "fresh coriander",
+          "name_ar": "كزبرة طازجة",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Rinse the lentils in cold water until the water runs almost clear.",
+        "Heat the oil in a large pot. Cook the chopped onion and carrot for 5 minutes, then add the garlic and cook for 1 minute.",
+        "Add the cumin and turmeric and stir for 30 seconds.",
+        "Add the lentils and the water. Bring to a boil, then lower the heat and simmer for 25 minutes, until the lentils are very soft. Skim off any foam.",
+        "Blend the soup with a hand blender until smooth (or leave it chunky). Add salt and pepper to taste.",
+        "Serve hot with a squeeze of lemon and some chopped coriander."
+      ],
+      "steps_ar": [
+        "اغسل العدس بالماء البارد حتى يصبح الماء شبه صافٍ.",
+        "سخّن الزيت في قدر كبير. قلّب البصل والجزر المقطعين 5 دقائق، ثم أضف الثوم وقلّب دقيقة.",
+        "أضف الكمون والكركم وحرّك نصف دقيقة.",
+        "أضف العدس والماء، واتركه يغلي ثم اخفض النار واتركه 25 دقيقة حتى ينضج العدس تمامًا. أزل الرغوة التي تظهر على السطح.",
+        "اخلط الشوربة بالخلاط اليدوي حتى تصبح ناعمة (أو اتركها بقطع صغيرة). أضف الملح والفلفل حسب الذوق.",
+        "قدّمها ساخنة مع عصرة ليمون وقليل من الكزبرة المفرومة."
+      ]
+    },
+    {
+      "id": "foul-medames",
+      "name_en": "Foul medames (fava bean breakfast)",
+      "name_ar": "فول مدمس",
+      "cuisine": "bahraini",
+      "time_minutes": 15,
+      "servings": 2,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/foul-medames.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "fava beans",
+          "name_ar": "فول",
+          "qty_en": "1 can",
+          "qty_ar": "1 علبة (400 غرام)"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "main": false
+        },
+        {
+          "name_en": "cumin",
+          "name_ar": "كمون",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "olive oil",
+          "name_ar": "زيت زيتون",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "¼ cup",
+          "qty_ar": "¼ كوب",
+          "main": false
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "optional": true
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "½",
+          "qty_ar": "½",
+          "optional": true
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        },
+        {
+          "name_en": "green chili",
+          "name_ar": "فلفل أخضر حار",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Pour the beans with their liquid into a small pot. Add the water and warm over medium heat for 5 minutes.",
+        "Crush the garlic with a pinch of salt and add it with the cumin. Mash about half of the beans with a fork, so it is creamy but still has some whole beans.",
+        "Simmer for 3 more minutes, then squeeze in the lemon juice and taste for salt.",
+        "Pour into a bowl and drizzle with the olive oil.",
+        "Top with chopped tomato, onion, parsley and chili if you have them. Serve warm with bread (gluten-free bread if needed)."
+      ],
+      "steps_ar": [
+        "اسكب الفول مع سائله في قدر صغير وأضف الماء، وسخّنه على نار متوسطة مدة 5 دقائق.",
+        "اهرس الثوم مع رشة ملح وأضفه مع الكمون. اهرس نصف الفول تقريبًا بالشوكة ليصبح كريميًا مع بقاء بعض الحبوب كاملة.",
+        "اتركه على نار هادئة 3 دقائق أخرى، ثم اعصر الليمون وتذوّق الملح.",
+        "اسكبه في طبق وصبّ زيت الزيتون فوقه.",
+        "زيّنه بالطماطم والبصل والبقدونس والفلفل الحار المفروم إن توفرت، وقدّمه دافئًا مع الخبز (خبز خالٍ من الغلوتين إذا لزم)."
+      ]
+    },
+    {
+      "id": "chana-masala",
+      "name_en": "Chana masala (chickpea curry)",
+      "name_ar": "شانا ماسالا (كاري الحمص)",
+      "cuisine": "indian",
+      "time_minutes": 35,
+      "servings": 4,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/chana-masala.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "chickpeas",
+          "name_ar": "حمص",
+          "qty_en": "2 cans",
+          "qty_ar": "2 علبة"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "3",
+          "qty_ar": "3"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "4 cloves",
+          "qty_ar": "4 فص",
+          "main": false
+        },
+        {
+          "name_en": "fresh ginger",
+          "name_ar": "زنجبيل طازج",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "garam masala",
+          "name_ar": "غرام ماسالا",
+          "qty_en": "2 tsp",
+          "qty_ar": "2 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "cumin",
+          "name_ar": "كمون",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "turmeric",
+          "name_ar": "كركم",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        },
+        {
+          "name_en": "chili powder",
+          "name_ar": "مسحوق الفلفل الحار",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "optional": true
+        },
+        {
+          "name_en": "lemon",
+          "name_ar": "ليمون أصفر",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "optional": true
+        },
+        {
+          "name_en": "fresh coriander",
+          "name_ar": "كزبرة طازجة",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Heat the oil in a large pan. Fry the chopped onions for 8 to 10 minutes until deep golden.",
+        "Add the garlic and grated ginger and cook for 1 minute.",
+        "Add the cumin, turmeric and chili powder (if using) and stir for 30 seconds.",
+        "Add the chopped tomatoes and cook for 8 minutes, until they break down into a thick paste.",
+        "Add the drained chickpeas, the water and salt. Simmer for 15 minutes. Mash a few chickpeas against the pan to thicken the sauce.",
+        "Stir in the garam masala. Finish with lemon juice and fresh coriander, and serve with rice."
+      ],
+      "steps_ar": [
+        "سخّن الزيت في مقلاة كبيرة وقلّب البصل المفروم 8 إلى 10 دقائق حتى يصبح ذهبيًا غامقًا.",
+        "أضف الثوم والزنجبيل المبشور وقلّب دقيقة واحدة.",
+        "أضف الكمون والكركم ومسحوق الفلفل الحار (إن رغبت) وحرّك نصف دقيقة.",
+        "أضف الطماطم المقطعة واتركها 8 دقائق حتى تتفتت وتصبح عجينة سميكة.",
+        "أضف الحمص المصفّى والماء والملح، واتركه على نار هادئة 15 دقيقة. اهرس بعض حبات الحمص على جدار المقلاة لتثخن الصلصة.",
+        "أضف الغرام ماسالا وحرّك. أنهِه بعصرة ليمون وكزبرة طازجة، وقدّمه مع الأرز."
+      ]
+    },
+    {
+      "id": "easy-chicken-curry",
+      "name_en": "Easy chicken curry",
+      "name_ar": "كاري الدجاج السهل",
+      "cuisine": "indian",
+      "time_minutes": 50,
+      "servings": 4,
+      "tags": [
+        "no-gluten"
+      ],
+      "image": "images/easy-chicken-curry.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "700 g",
+          "qty_ar": "700 غرام"
+        },
+        {
+          "name_en": "yogurt",
+          "name_ar": "زبادي",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "4 cloves",
+          "qty_ar": "4 فص",
+          "main": false
+        },
+        {
+          "name_en": "fresh ginger",
+          "name_ar": "زنجبيل طازج",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "curry powder",
+          "name_ar": "بهارات الكاري",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        },
+        {
+          "name_en": "fresh coriander",
+          "name_ar": "كزبرة طازجة",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        },
+        {
+          "name_en": "green chili",
+          "name_ar": "فلفل أخضر حار",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Mix the chicken with the yogurt, half of the curry powder and a pinch of salt. Leave it for 15 minutes (or longer in the fridge).",
+        "Heat the oil in a large pot and fry the chopped onions for 8 minutes until golden.",
+        "Add the garlic and grated ginger and cook for 1 minute, then add the rest of the curry powder and stir for 30 seconds.",
+        "Add the chopped tomatoes and cook for 5 minutes until soft.",
+        "Add the chicken with its marinade and the water. Cover and simmer for 25 minutes, stirring now and then, until the chicken is cooked and the sauce is thick.",
+        "Taste for salt, sprinkle with coriander and serve with rice."
+      ],
+      "steps_ar": [
+        "اخلط الدجاج مع الزبادي ونصف كمية بهارات الكاري ورشة ملح، واتركه 15 دقيقة (أو أكثر في الثلاجة).",
+        "سخّن الزيت في قدر كبير وقلّب البصل المفروم 8 دقائق حتى يصبح ذهبيًا.",
+        "أضف الثوم والزنجبيل المبشور وقلّب دقيقة، ثم أضف باقي بهارات الكاري وحرّك نصف دقيقة.",
+        "أضف الطماطم المقطعة واتركها 5 دقائق حتى تذبل.",
+        "أضف الدجاج مع التتبيلة والماء، وغطِّ القدر واتركه على نار هادئة 25 دقيقة مع التحريك من وقت لآخر حتى ينضج الدجاج ويثخن المرق.",
+        "تذوّق الملح ورشّ الكزبرة وقدّمه مع الأرز."
+      ]
+    },
+    {
+      "id": "egg-curry",
+      "name_en": "Egg curry",
+      "name_ar": "كاري البيض",
+      "cuisine": "indian",
+      "time_minutes": 30,
+      "servings": 3,
+      "tags": [
+        "vegetarian",
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/egg-curry.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "egg",
+          "name_ar": "بيض",
+          "qty_en": "6",
+          "qty_ar": "6"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "3 cloves",
+          "qty_ar": "3 فص",
+          "main": false
+        },
+        {
+          "name_en": "fresh ginger",
+          "name_ar": "زنجبيل طازج",
+          "qty_en": "1 tbsp",
+          "qty_ar": "1 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "turmeric",
+          "name_ar": "كركم",
+          "qty_en": "½ tsp",
+          "qty_ar": "½ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "garam masala",
+          "name_ar": "غرام ماسالا",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب",
+          "main": false
+        },
+        {
+          "name_en": "chili powder",
+          "name_ar": "مسحوق الفلفل الحار",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "optional": true
+        },
+        {
+          "name_en": "fresh coriander",
+          "name_ar": "كزبرة طازجة",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Boil the eggs for 9 minutes. Cool them in cold water, peel them and make 2 or 3 small cuts in each one.",
+        "Heat 1 tablespoon of oil in a pan. Fry the eggs for 2 minutes with a pinch of turmeric and salt until lightly golden, then set them aside.",
+        "Add the remaining oil and fry the chopped onions for 8 minutes until golden. Add the garlic and ginger and cook for 1 minute.",
+        "Add the rest of the turmeric, the chili powder (if using) and the chopped tomatoes. Cook for 8 minutes until the tomatoes melt into a sauce.",
+        "Add the water and salt and simmer for 5 minutes. Add the eggs and the garam masala and cook for 5 more minutes.",
+        "Sprinkle with coriander and serve with rice."
+      ],
+      "steps_ar": [
+        "اسلق البيض 9 دقائق، ثم برّده بالماء البارد وقشّره واصنع 2 أو 3 شقوق صغيرة في كل بيضة.",
+        "سخّن ملعقة كبيرة من الزيت في مقلاة وقلّب البيض دقيقتين مع رشة كركم وملح حتى يصبح ذهبيًا خفيفًا، ثم أخرجه جانبًا.",
+        "أضف باقي الزيت وقلّب البصل المفروم 8 دقائق حتى يصبح ذهبيًا. أضف الثوم والزنجبيل وقلّب دقيقة.",
+        "أضف باقي الكركم ومسحوق الفلفل الحار (إن رغبت) والطماطم المقطعة، واتركها 8 دقائق حتى تذوب وتتحول إلى صلصة.",
+        "أضف الماء والملح واتركها على نار هادئة 5 دقائق. أضف البيض والغرام ماسالا واتركها 5 دقائق أخرى.",
+        "رشّ الكزبرة وقدّمه مع الأرز."
+      ]
+    },
+    {
+      "id": "pasta-al-pomodoro",
+      "name_en": "Pasta al pomodoro (fresh tomato pasta)",
+      "name_ar": "معكرونة بصلصة الطماطم الطازجة",
+      "cuisine": "italian",
+      "time_minutes": 25,
+      "servings": 3,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy"
+      ],
+      "image": "images/pasta-al-pomodoro.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "pasta",
+          "name_ar": "معكرونة",
+          "qty_en": "300 g",
+          "qty_ar": "300 غرام"
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "500 g",
+          "qty_ar": "500 غرام"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "olive oil",
+          "name_ar": "زيت زيتون",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "2 L",
+          "qty_ar": "2 لتر",
+          "main": false
+        },
+        {
+          "name_en": "fresh basil",
+          "name_ar": "ريحان طازج",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Chop the tomatoes. Slice the garlic.",
+        "Heat the olive oil in a wide pan over medium heat. Cook the garlic for 30 seconds, without letting it brown.",
+        "Add the tomatoes, a pinch of salt and pepper. Simmer for 15 minutes, pressing the tomatoes with a spoon, until you have a thick sauce.",
+        "Meanwhile, boil the pasta in plenty of salted water for the time on the packet, until al dente. Keep a cup of the pasta water.",
+        "Drain the pasta and toss it in the sauce for 1 minute, adding a splash of pasta water if the sauce is too thick.",
+        "Tear the basil over the top and serve right away."
+      ],
+      "steps_ar": [
+        "قطّع الطماطم وشرّح الثوم.",
+        "سخّن زيت الزيتون في مقلاة واسعة على نار متوسطة، وقلّب الثوم نصف دقيقة دون أن يحمر.",
+        "أضف الطماطم ورشة ملح وفلفل أسود، واتركها 15 دقيقة على نار هادئة مع الضغط على الطماطم بالملعقة حتى تصبح صلصة سميكة.",
+        "في هذه الأثناء اسلق المعكرونة في كمية وفيرة من الماء المملّح حسب الوقت المكتوب على العبوة حتى تنضج وتبقى متماسكة. احتفظ بكوب من ماء السلق.",
+        "صفّ المعكرونة وقلّبها مع الصلصة دقيقة، وأضف قليلًا من ماء السلق إذا كانت الصلصة سميكة.",
+        "مزّق الريحان فوقها وقدّمها فورًا."
+      ]
+    },
+    {
+      "id": "potato-frittata",
+      "name_en": "Potato and onion frittata",
+      "name_ar": "فريتاتا البطاطس والبصل",
+      "cuisine": "italian",
+      "time_minutes": 35,
+      "servings": 3,
+      "tags": [
+        "vegetarian",
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/potato-frittata.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "egg",
+          "name_ar": "بيض",
+          "qty_en": "6",
+          "qty_ar": "6"
+        },
+        {
+          "name_en": "potato",
+          "name_ar": "بطاطس",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "olive oil",
+          "name_ar": "زيت زيتون",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "parsley",
+          "name_ar": "بقدونس",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Peel the potatoes and slice them very thinly. Slice the onion.",
+        "Heat the olive oil in a 24 cm non-stick pan over medium-low heat. Add the potatoes and onion with a pinch of salt, cover and cook for 12 to 15 minutes, stirring now and then, until soft.",
+        "Beat the eggs with salt and pepper in a large bowl. Add the potatoes and onion and mix gently.",
+        "Pour the mixture back into the pan and cook on low heat for 6 to 8 minutes, until the edges are set and the middle is almost firm.",
+        "Place a large plate over the pan, flip the frittata onto it, then slide it back into the pan to cook the other side for 3 minutes.",
+        "Let it rest for 5 minutes, sprinkle with parsley and cut into wedges."
+      ],
+      "steps_ar": [
+        "قشّر البطاطس وقطّعها شرائح رقيقة جدًا، وقطّع البصل شرائح.",
+        "سخّن زيت الزيتون في مقلاة غير لاصقة قطرها 24 سم على نار متوسطة إلى هادئة. أضف البطاطس والبصل مع رشة ملح، وغطِّ المقلاة واتركها 12 إلى 15 دقيقة مع التحريك من وقت لآخر حتى تنضج.",
+        "اخفق البيض مع الملح والفلفل الأسود في وعاء كبير، ثم أضف البطاطس والبصل وقلّب برفق.",
+        "أعد الخليط إلى المقلاة واتركه على نار هادئة 6 إلى 8 دقائق حتى تتماسك الأطراف ويقارب الوسط على التماسك.",
+        "ضع طبقًا كبيرًا فوق المقلاة واقلب الفريتاتا عليه، ثم أعدها إلى المقلاة لتنضج من الجهة الأخرى 3 دقائق.",
+        "اتركها ترتاح 5 دقائق ورشّ البقدونس وقطّعها إلى مثلثات."
+      ]
+    },
+    {
+      "id": "chicken-tacos",
+      "name_en": "Chicken tacos with fresh salsa",
+      "name_ar": "تاكو الدجاج مع السالسا",
+      "cuisine": "mexican",
+      "time_minutes": 30,
+      "servings": 4,
+      "tags": [
+        "no-dairy"
+      ],
+      "image": "images/chicken-tacos.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "chicken",
+          "name_ar": "دجاج",
+          "qty_en": "500 g",
+          "qty_ar": "500 غرام"
+        },
+        {
+          "name_en": "tortilla",
+          "name_ar": "خبز التورتيلا",
+          "qty_en": "8",
+          "qty_ar": "8"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "cumin",
+          "name_ar": "كمون",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "chili powder",
+          "name_ar": "مسحوق الفلفل الحار",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "lime",
+          "name_ar": "ليمون أخضر",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "fresh coriander",
+          "name_ar": "كزبرة طازجة",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Cut the chicken into small strips. Mix it with the cumin, chili powder, crushed garlic, half of the lime juice and a pinch of salt. Leave it for 10 minutes.",
+        "Make the salsa: finely chop the tomatoes and half of the onion. Mix with the rest of the lime juice, a pinch of salt and chopped coriander.",
+        "Heat the oil in a pan over medium-high heat. Cook the chicken for 6 to 8 minutes, stirring, until golden and cooked through.",
+        "Slice the remaining onion and add it for the last 2 minutes.",
+        "Warm each tortilla in a dry pan for 20 seconds on each side.",
+        "Fill the tortillas with the chicken and top with the salsa."
+      ],
+      "steps_ar": [
+        "قطّع الدجاج شرائح صغيرة. اخلطه مع الكمون ومسحوق الفلفل الحار والثوم المهروس ونصف عصير الليمون الأخضر ورشة ملح، واتركه 10 دقائق.",
+        "حضّر السالسا: قطّع الطماطم ونصف البصل ناعمًا، واخلطها مع باقي عصير الليمون ورشة ملح والكزبرة المفرومة.",
+        "سخّن الزيت في مقلاة على نار متوسطة إلى عالية، وقلّب الدجاج 6 إلى 8 دقائق حتى يصبح ذهبيًا وينضج.",
+        "قطّع باقي البصل شرائح وأضفه في آخر دقيقتين.",
+        "سخّن كل خبزة تورتيلا في مقلاة جافة 20 ثانية من كل جهة.",
+        "املأ التورتيلا بالدجاج وزيّنها بالسالسا."
+      ]
+    },
+    {
+      "id": "black-bean-rice-bowl",
+      "name_en": "Black bean and rice bowl",
+      "name_ar": "وعاء الأرز والفاصوليا السوداء",
+      "cuisine": "mexican",
+      "time_minutes": 30,
+      "servings": 3,
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "no-dairy",
+        "no-gluten"
+      ],
+      "image": "images/black-bean-rice-bowl.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "black beans",
+          "name_ar": "فاصوليا سوداء",
+          "qty_en": "1 can",
+          "qty_ar": "1 علبة"
+        },
+        {
+          "name_en": "rice",
+          "name_ar": "أرز",
+          "qty_en": "1 cup",
+          "qty_ar": "1 كوب"
+        },
+        {
+          "name_en": "onion",
+          "name_ar": "بصل",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "main": false
+        },
+        {
+          "name_en": "tomato",
+          "name_ar": "طماطم",
+          "qty_en": "2",
+          "qty_ar": "2"
+        },
+        {
+          "name_en": "garlic",
+          "name_ar": "ثوم",
+          "qty_en": "2 cloves",
+          "qty_ar": "2 فص",
+          "main": false
+        },
+        {
+          "name_en": "cumin",
+          "name_ar": "كمون",
+          "qty_en": "1 tsp",
+          "qty_ar": "1 ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "lime",
+          "name_ar": "ليمون أخضر",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "main": false
+        },
+        {
+          "name_en": "vegetable oil",
+          "name_ar": "زيت نباتي",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب",
+          "main": false
+        },
+        {
+          "name_en": "sweet corn",
+          "name_ar": "ذرة حلوة",
+          "qty_en": "½ cup",
+          "qty_ar": "½ كوب",
+          "optional": true
+        },
+        {
+          "name_en": "fresh coriander",
+          "name_ar": "كزبرة طازجة",
+          "qty_en": "1 handful",
+          "qty_ar": "1 حفنة",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Rinse the rice. Cook it with the water and a pinch of salt: bring to a boil, cover, cook on low heat for 12 minutes, then let it rest for 5 minutes.",
+        "Heat the oil in a pan. Cook half of the chopped onion for 4 minutes, then add the garlic and cumin and cook for 1 minute.",
+        "Add the drained black beans, a splash of water and a pinch of salt. Simmer for 8 minutes and mash a few of the beans.",
+        "Make a fresh salsa with the chopped tomatoes, the rest of the onion, the lime juice, salt and coriander.",
+        "Serve the rice in bowls, topped with the beans, the salsa and the sweet corn if you have it."
+      ],
+      "steps_ar": [
+        "اغسل الأرز. اطبخه مع الماء ورشة ملح: اتركه يغلي ثم غطِّه واطبخه على نار هادئة 12 دقيقة، ثم اتركه يرتاح 5 دقائق.",
+        "سخّن الزيت في مقلاة. قلّب نصف البصل المفروم 4 دقائق، ثم أضف الثوم والكمون وقلّب دقيقة.",
+        "أضف الفاصوليا السوداء المصفّاة وقليلًا من الماء ورشة ملح. اتركها على نار هادئة 8 دقائق واهرس بعض الحبات.",
+        "حضّر سالسا طازجة من الطماطم المقطعة وباقي البصل وعصير الليمون الأخضر والملح والكزبرة.",
+        "قدّم الأرز في أوعية وضع فوقه الفاصوليا والسالسا والذرة الحلوة إن توفرت."
+      ]
+    },
+    {
+      "id": "fluffy-pancakes",
+      "name_en": "Fluffy pancakes",
+      "name_ar": "بان كيك هش",
+      "cuisine": "american",
+      "time_minutes": 25,
+      "servings": 4,
+      "tags": [
+        "vegetarian"
+      ],
+      "image": "images/fluffy-pancakes.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "flour",
+          "name_ar": "دقيق",
+          "qty_en": "1½ cups",
+          "qty_ar": "1½ كوب"
+        },
+        {
+          "name_en": "milk",
+          "name_ar": "حليب",
+          "qty_en": "1¼ cups",
+          "qty_ar": "1¼ كوب"
+        },
+        {
+          "name_en": "egg",
+          "name_ar": "بيض",
+          "qty_en": "1",
+          "qty_ar": "1"
+        },
+        {
+          "name_en": "sugar",
+          "name_ar": "سكر",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "baking powder",
+          "name_ar": "بيكنج باودر",
+          "qty_en": "2 tsp",
+          "qty_ar": "2 ملعقة صغيرة"
+        },
+        {
+          "name_en": "butter",
+          "name_ar": "زبدة",
+          "qty_en": "3 tbsp",
+          "qty_ar": "3 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "¼ tsp",
+          "qty_ar": "¼ ملعقة صغيرة",
+          "main": false
+        },
+        {
+          "name_en": "honey",
+          "name_ar": "عسل",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "optional": true
+        },
+        {
+          "name_en": "banana",
+          "name_ar": "موز",
+          "qty_en": "1",
+          "qty_ar": "1",
+          "optional": true
+        }
+      ],
+      "steps_en": [
+        "Mix the flour, sugar, baking powder and salt in a large bowl.",
+        "In another bowl, whisk the milk, the egg and 2 tablespoons of melted butter.",
+        "Pour the wet mixture into the dry one and stir just until combined. A few lumps are fine. Leave the batter to rest for 5 minutes.",
+        "Heat a non-stick pan over medium heat and brush it with a little butter.",
+        "Pour about ¼ cup of batter for each pancake. Cook for 2 to 3 minutes until bubbles appear, then flip and cook for 1 to 2 minutes.",
+        "Serve warm with honey and sliced banana."
+      ],
+      "steps_ar": [
+        "اخلط الدقيق والسكر والبيكنج باودر والملح في وعاء كبير.",
+        "في وعاء آخر اخفق الحليب والبيضة وملعقتين كبيرتين من الزبدة المذابة.",
+        "اسكب الخليط السائل على الجاف وحرّك فقط حتى يمتزج. لا بأس ببعض الكتل الصغيرة. اترك العجينة ترتاح 5 دقائق.",
+        "سخّن مقلاة غير لاصقة على نار متوسطة ودهنها بقليل من الزبدة.",
+        "اسكب نحو ¼ كوب من العجينة لكل قرص. اتركه 2 إلى 3 دقائق حتى تظهر الفقاعات، ثم اقلبه واتركه دقيقة إلى دقيقتين.",
+        "قدّمه دافئًا مع العسل وشرائح الموز."
+      ]
+    },
+    {
+      "id": "mac-and-cheese",
+      "name_en": "Stovetop mac and cheese",
+      "name_ar": "معكرونة بالجبنة",
+      "cuisine": "american",
+      "time_minutes": 30,
+      "servings": 4,
+      "tags": [
+        "vegetarian"
+      ],
+      "image": "images/mac-and-cheese.svg",
+      "sample": true,
+      "ingredients": [
+        {
+          "name_en": "pasta",
+          "name_ar": "معكرونة",
+          "qty_en": "250 g",
+          "qty_ar": "250 غرام"
+        },
+        {
+          "name_en": "milk",
+          "name_ar": "حليب",
+          "qty_en": "2 cups",
+          "qty_ar": "2 كوب"
+        },
+        {
+          "name_en": "butter",
+          "name_ar": "زبدة",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة",
+          "main": false
+        },
+        {
+          "name_en": "flour",
+          "name_ar": "دقيق",
+          "qty_en": "2 tbsp",
+          "qty_ar": "2 ملعقة كبيرة"
+        },
+        {
+          "name_en": "cheese",
+          "name_ar": "جبنة",
+          "qty_en": "200 g",
+          "qty_ar": "200 غرام"
+        },
+        {
+          "name_en": "salt",
+          "name_ar": "ملح",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "black pepper",
+          "name_ar": "فلفل أسود",
+          "qty_en": "to taste",
+          "qty_ar": "حسب الذوق",
+          "main": false
+        },
+        {
+          "name_en": "water",
+          "name_ar": "ماء",
+          "qty_en": "2 L",
+          "qty_ar": "2 لتر",
+          "main": false
+        }
+      ],
+      "steps_en": [
+        "Boil the pasta in salted water until just tender. Drain it.",
+        "Melt the butter in a pot over medium heat. Add the flour and stir for 1 minute.",
+        "Slowly pour in the milk, whisking all the time, and cook for 5 minutes until the sauce thickens.",
+        "Turn off the heat. Stir in the grated cheese until it melts, then add salt and pepper.",
+        "Mix the pasta into the sauce and serve at once."
+      ],
+      "steps_ar": [
+        "اسلق المعكرونة في ماء مملّح حتى تنضج ثم صفّها.",
+        "ذوّب الزبدة في قدر على نار متوسطة. أضف الدقيق وحرّك دقيقة واحدة.",
+        "اسكب الحليب ببطء مع التحريك المستمر بالخفاقة، واتركه 5 دقائق حتى تثخن الصلصة.",
+        "أطفئ النار. أضف الجبنة المبشورة وحرّك حتى تذوب، ثم أضف الملح والفلفل الأسود.",
+        "اخلط المعكرونة مع الصلصة وقدّمها فورًا."
+      ]
+    }
+  ]
+}

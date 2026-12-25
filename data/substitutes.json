@@ -1,0 +1,499 @@
+{
+  "_comment": [
+    "SAMPLE DATA - CHECK EACH SUBSTITUTE BY COOKING IT BEFORE YOU CLAIM IT IS TESTED.",
+    "Each entry means: if the recipe needs 'a' you can use 'b' instead. If two_way is true it also works the other way round.",
+    "breaks: diet tags that using 'b' would break (for example honey is not vegan). The site hides that substitute when the user chose that preference.",
+    "Use the same name_en / name_ar as in recipes.json."
+  ],
+  "substitutes": [
+    {
+      "id": "yogurt-sour-cream",
+      "a": {
+        "name_en": "yogurt",
+        "name_ar": "زبادي"
+      },
+      "b": {
+        "name_en": "sour cream",
+        "name_ar": "كريمة حامضة"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount. Sour cream is a little richer.",
+      "note_ar": "استخدم نفس الكمية. الكريمة الحامضة أغنى قليلًا."
+    },
+    {
+      "id": "coriander-parsley",
+      "a": {
+        "name_en": "fresh coriander",
+        "name_ar": "كزبرة طازجة"
+      },
+      "b": {
+        "name_en": "parsley",
+        "name_ar": "بقدونس"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount. Parsley is milder.",
+      "note_ar": "استخدم نفس الكمية. البقدونس أخف نكهة."
+    },
+    {
+      "id": "tomato-paste-to-tomato",
+      "a": {
+        "name_en": "tomato paste",
+        "name_ar": "معجون الطماطم"
+      },
+      "b": {
+        "name_en": "tomato",
+        "name_ar": "طماطم"
+      },
+      "two_way": false,
+      "note_en": "For each tablespoon of paste, grate 1 ripe tomato and cook the dish 5 minutes longer.",
+      "note_ar": "مقابل كل ملعقة كبيرة من المعجون، ابشر حبة طماطم ناضجة واتركها على النار 5 دقائق إضافية."
+    },
+    {
+      "id": "tomato-to-tomato-paste",
+      "a": {
+        "name_en": "tomato",
+        "name_ar": "طماطم"
+      },
+      "b": {
+        "name_en": "tomato paste",
+        "name_ar": "معجون الطماطم"
+      },
+      "two_way": false,
+      "note_en": "For each fresh tomato, mix 1 tablespoon of paste with ¼ cup of water.",
+      "note_ar": "مقابل كل حبة طماطم، اخلط ملعقة كبيرة من المعجون مع ¼ كوب ماء."
+    },
+    {
+      "id": "butter-ghee",
+      "a": {
+        "name_en": "butter",
+        "name_ar": "زبدة"
+      },
+      "b": {
+        "name_en": "ghee",
+        "name_ar": "سمن"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount.",
+      "note_ar": "استخدم نفس الكمية."
+    },
+    {
+      "id": "butter-oil",
+      "a": {
+        "name_en": "butter",
+        "name_ar": "زبدة"
+      },
+      "b": {
+        "name_en": "vegetable oil",
+        "name_ar": "زيت نباتي"
+      },
+      "two_way": false,
+      "note_en": "Use the same amount of oil. The taste is a little less rich.",
+      "note_ar": "استخدم نفس الكمية من الزيت. الطعم أقل غنى قليلًا."
+    },
+    {
+      "id": "milk-almond-milk",
+      "a": {
+        "name_en": "milk",
+        "name_ar": "حليب"
+      },
+      "b": {
+        "name_en": "almond milk",
+        "name_ar": "حليب اللوز"
+      },
+      "two_way": false,
+      "note_en": "Use the same amount. Choose unsweetened almond milk.",
+      "note_ar": "استخدم نفس الكمية. اختر حليب لوز غير محلّى."
+    },
+    {
+      "id": "lemon-lime",
+      "a": {
+        "name_en": "lemon",
+        "name_ar": "ليمون أصفر"
+      },
+      "b": {
+        "name_en": "lime",
+        "name_ar": "ليمون أخضر"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount of juice. The taste is slightly different.",
+      "note_ar": "استخدم نفس الكمية من العصير. الطعم يختلف قليلًا."
+    },
+    {
+      "id": "dried-lime-lemon",
+      "a": {
+        "name_en": "dried lime",
+        "name_ar": "ليمون أسود مجفف"
+      },
+      "b": {
+        "name_en": "lemon",
+        "name_ar": "ليمون أصفر"
+      },
+      "two_way": false,
+      "note_en": "For each dried lime, use the juice of ½ lemon and a little grated peel, added near the end of cooking.",
+      "note_ar": "مقابل كل ليمونة سوداء، استخدم عصير نصف ليمونة وقليلًا من القشر المبشور، وأضفه قرب نهاية الطبخ."
+    },
+    {
+      "id": "baharat-garam-masala",
+      "a": {
+        "name_en": "baharat",
+        "name_ar": "بهارات خليجية"
+      },
+      "b": {
+        "name_en": "garam masala",
+        "name_ar": "غرام ماسالا"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount. The flavour is similar but not identical.",
+      "note_ar": "استخدم نفس الكمية. النكهة قريبة لكنها ليست مطابقة."
+    },
+    {
+      "id": "curry-powder-to-garam-masala",
+      "a": {
+        "name_en": "curry powder",
+        "name_ar": "بهارات الكاري"
+      },
+      "b": {
+        "name_en": "garam masala",
+        "name_ar": "غرام ماسالا"
+      },
+      "two_way": false,
+      "note_en": "Use the same amount of garam masala and add a pinch of turmeric for the colour.",
+      "note_ar": "استخدم نفس الكمية من الغرام ماسالا وأضف رشة كركم للون."
+    },
+    {
+      "id": "garam-masala-to-curry-powder",
+      "a": {
+        "name_en": "garam masala",
+        "name_ar": "غرام ماسالا"
+      },
+      "b": {
+        "name_en": "curry powder",
+        "name_ar": "بهارات الكاري"
+      },
+      "two_way": false,
+      "note_en": "Use the same amount of curry powder.",
+      "note_ar": "استخدم نفس الكمية من بهارات الكاري."
+    },
+    {
+      "id": "saffron-turmeric",
+      "a": {
+        "name_en": "saffron",
+        "name_ar": "زعفران"
+      },
+      "b": {
+        "name_en": "turmeric",
+        "name_ar": "كركم"
+      },
+      "two_way": false,
+      "note_en": "Use ¼ teaspoon of turmeric for the colour. The flavour will be different.",
+      "note_ar": "استخدم ¼ ملعقة صغيرة من الكركم للون. ستختلف النكهة."
+    },
+    {
+      "id": "egg-banana",
+      "a": {
+        "name_en": "egg",
+        "name_ar": "بيض"
+      },
+      "b": {
+        "name_en": "banana",
+        "name_ar": "موز"
+      },
+      "two_way": false,
+      "note_en": "In pancakes and cakes, use 1 mashed ripe banana in place of 1 egg. Not suitable for omelettes or frittata.",
+      "note_ar": "في البان كيك والكيك، استخدم موزة ناضجة مهروسة بدل البيضة. لا تصلح للعجة أو الفريتاتا."
+    },
+    {
+      "id": "basil-oregano",
+      "a": {
+        "name_en": "fresh basil",
+        "name_ar": "ريحان طازج"
+      },
+      "b": {
+        "name_en": "dried oregano",
+        "name_ar": "أوريجانو مجفف"
+      },
+      "two_way": false,
+      "note_en": "Use about 1 teaspoon of dried oregano in place of 1 handful of fresh basil.",
+      "note_ar": "استخدم نحو ملعقة صغيرة من الأوريجانو المجفف بدل حفنة ريحان طازج."
+    },
+    {
+      "id": "garlic-garlic-powder",
+      "a": {
+        "name_en": "garlic",
+        "name_ar": "ثوم"
+      },
+      "b": {
+        "name_en": "garlic powder",
+        "name_ar": "مسحوق الثوم"
+      },
+      "two_way": false,
+      "note_en": "Use ¼ teaspoon of garlic powder for each clove.",
+      "note_ar": "استخدم ¼ ملعقة صغيرة من مسحوق الثوم لكل فص."
+    },
+    {
+      "id": "ginger-ground-ginger",
+      "a": {
+        "name_en": "fresh ginger",
+        "name_ar": "زنجبيل طازج"
+      },
+      "b": {
+        "name_en": "ground ginger",
+        "name_ar": "زنجبيل مطحون"
+      },
+      "two_way": false,
+      "note_en": "Use ¼ teaspoon of ground ginger for each tablespoon of fresh ginger.",
+      "note_ar": "استخدم ¼ ملعقة صغيرة من الزنجبيل المطحون مقابل كل ملعقة كبيرة من الزنجبيل الطازج."
+    },
+    {
+      "id": "black-beans-kidney-beans",
+      "a": {
+        "name_en": "black beans",
+        "name_ar": "فاصوليا سوداء"
+      },
+      "b": {
+        "name_en": "kidney beans",
+        "name_ar": "فاصوليا حمراء"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount. Drain and rinse canned beans.",
+      "note_ar": "استخدم نفس الكمية. صفِّ الفاصوليا المعلبة واغسلها."
+    },
+    {
+      "id": "fava-chickpeas",
+      "a": {
+        "name_en": "fava beans",
+        "name_ar": "فول"
+      },
+      "b": {
+        "name_en": "chickpeas",
+        "name_ar": "حمص"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount of canned beans. The taste will be a little different.",
+      "note_ar": "استخدم نفس الكمية من البقوليات المعلبة. سيختلف الطعم قليلًا."
+    },
+    {
+      "id": "tortilla-pita",
+      "a": {
+        "name_en": "tortilla",
+        "name_ar": "خبز التورتيلا"
+      },
+      "b": {
+        "name_en": "pita bread",
+        "name_ar": "خبز عربي"
+      },
+      "two_way": false,
+      "note_en": "Warm the pita and fold it around the filling.",
+      "note_ar": "سخّن الخبز العربي واطوه حول الحشوة.",
+      "breaks": [
+        "no-gluten"
+      ]
+    },
+    {
+      "id": "chicken-lamb",
+      "a": {
+        "name_en": "chicken",
+        "name_ar": "دجاج"
+      },
+      "b": {
+        "name_en": "lamb",
+        "name_ar": "لحم ضأن"
+      },
+      "two_way": true,
+      "note_en": "Use the same weight. Lamb needs much longer cooking (about 60 to 90 minutes until tender).",
+      "note_ar": "استخدم نفس الوزن. لحم الضأن يحتاج وقت طبخ أطول بكثير (نحو 60 إلى 90 دقيقة حتى ينضج)."
+    },
+    {
+      "id": "sugar-honey",
+      "a": {
+        "name_en": "sugar",
+        "name_ar": "سكر"
+      },
+      "b": {
+        "name_en": "honey",
+        "name_ar": "عسل"
+      },
+      "two_way": false,
+      "note_en": "Use about ¾ of the amount in honey.",
+      "note_ar": "استخدم نحو ¾ الكمية من العسل.",
+      "breaks": [
+        "vegan"
+      ]
+    },
+    {
+      "id": "vermicelli-pasta",
+      "a": {
+        "name_en": "vermicelli",
+        "name_ar": "شعيرية"
+      },
+      "b": {
+        "name_en": "pasta",
+        "name_ar": "معكرونة"
+      },
+      "two_way": false,
+      "note_en": "Use thin spaghetti broken into 2 cm pieces and cook it a few minutes longer.",
+      "note_ar": "استخدم سباغيتي رفيعة مكسّرة إلى قطع طولها 2 سم، واتركها بضع دقائق أطول.",
+      "breaks": [
+        "no-gluten"
+      ]
+    },
+    {
+      "id": "olive-oil-vegetable-oil",
+      "a": {
+        "name_en": "olive oil",
+        "name_ar": "زيت زيتون"
+      },
+      "b": {
+        "name_en": "vegetable oil",
+        "name_ar": "زيت نباتي"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount.",
+      "note_ar": "استخدم نفس الكمية."
+    },
+    {
+      "id": "pine-nuts-almonds",
+      "a": {
+        "name_en": "pine nuts",
+        "name_ar": "صنوبر"
+      },
+      "b": {
+        "name_en": "almonds",
+        "name_ar": "لوز"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount of toasted almonds. Pine nuts are milder.",
+      "note_ar": "استخدم نفس الكمية من اللوز المحمّص. الصنوبر أخف نكهة."
+    },
+    {
+      "id": "pistachio-almonds",
+      "a": {
+        "name_en": "pistachio",
+        "name_ar": "فستق"
+      },
+      "b": {
+        "name_en": "almonds",
+        "name_ar": "لوز"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount of crushed almonds.",
+      "note_ar": "استخدم نفس الكمية من اللوز المطحون."
+    },
+    {
+      "id": "eggplant-zucchini",
+      "a": {
+        "name_en": "eggplant",
+        "name_ar": "باذنجان"
+      },
+      "b": {
+        "name_en": "zucchini",
+        "name_ar": "كوسا"
+      },
+      "two_way": true,
+      "note_en": "Use the same weight. Zucchini cooks faster, so cut it a little thicker.",
+      "note_ar": "استخدم نفس الوزن. الكوسا تنضج أسرع، فقطّعها أسمك قليلًا."
+    },
+    {
+      "id": "vinegar-lemon",
+      "a": {
+        "name_en": "vinegar",
+        "name_ar": "خل"
+      },
+      "b": {
+        "name_en": "lemon",
+        "name_ar": "ليمون أصفر"
+      },
+      "two_way": true,
+      "note_en": "Use the same amount of lemon juice.",
+      "note_ar": "استخدم نفس الكمية من عصير الليمون."
+    },
+    {
+      "id": "tamarind-lemon",
+      "a": {
+        "name_en": "tamarind",
+        "name_ar": "تمر هندي"
+      },
+      "b": {
+        "name_en": "lemon",
+        "name_ar": "ليمون أصفر"
+      },
+      "two_way": false,
+      "note_en": "Use the juice of 1 lemon for each ¼ cup of tamarind juice. The taste is less sweet.",
+      "note_ar": "استخدم عصير ليمونة لكل ¼ كوب من عصير التمر الهندي. الطعم أقل حلاوة."
+    },
+    {
+      "id": "sumac-lemon",
+      "a": {
+        "name_en": "sumac",
+        "name_ar": "سماق"
+      },
+      "b": {
+        "name_en": "lemon",
+        "name_ar": "ليمون أصفر"
+      },
+      "two_way": false,
+      "note_en": "Squeeze fresh lemon over the dish just before serving.",
+      "note_ar": "اعصر ليمونًا طازجًا فوق الطبق قبل التقديم مباشرة."
+    },
+    {
+      "id": "mayonnaise-yogurt",
+      "a": {
+        "name_en": "mayonnaise",
+        "name_ar": "مايونيز"
+      },
+      "b": {
+        "name_en": "yogurt",
+        "name_ar": "زبادي"
+      },
+      "two_way": false,
+      "note_en": "Use the same amount of thick yogurt for a lighter taste.",
+      "note_ar": "استخدم نفس الكمية من الزبادي الثخين لطعم أخف.",
+      "breaks": [
+        "vegan",
+        "no-dairy"
+      ]
+    },
+    {
+      "id": "sliced-bread-pita",
+      "a": {
+        "name_en": "sliced bread",
+        "name_ar": "خبز توست"
+      },
+      "b": {
+        "name_en": "pita bread",
+        "name_ar": "خبز عربي"
+      },
+      "two_way": true,
+      "note_en": "Toast the pita in the oven and cut it to fit.",
+      "note_ar": "حمّص الخبز العربي في الفرن وقصّه على المقاس."
+    },
+    {
+      "id": "ketchup-tomato-paste",
+      "a": {
+        "name_en": "ketchup",
+        "name_ar": "كاتشب"
+      },
+      "b": {
+        "name_en": "tomato paste",
+        "name_ar": "معجون الطماطم"
+      },
+      "two_way": false,
+      "note_en": "Use 1 tbsp of tomato paste mixed with ½ tsp of sugar for each tbsp of ketchup.",
+      "note_ar": "استخدم ملعقة كبيرة من معجون الطماطم مع نصف ملعقة صغيرة سكر مقابل كل ملعقة كبيرة كاتشب."
+    },
+    {
+      "id": "minced-meat-chicken",
+      "a": {
+        "name_en": "minced meat",
+        "name_ar": "لحم مفروم"
+      },
+      "b": {
+        "name_en": "chicken",
+        "name_ar": "دجاج"
+      },
+      "two_way": true,
+      "note_en": "Use minced chicken in the same weight. It cooks faster.",
+      "note_ar": "استخدم دجاجًا مفرومًا بنفس الوزن. ينضج أسرع."
+    }
+  ]
+}

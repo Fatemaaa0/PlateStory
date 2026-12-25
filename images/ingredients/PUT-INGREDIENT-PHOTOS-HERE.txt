@@ -1,0 +1,2 @@
+Save ingredient photos here, named after the ingredient with dashes: chicken.jpg, tomato-paste.jpg, dried-lime.png
+Then run: python tools/scan_ingredient_photos.py   (README, section 4, step 3)

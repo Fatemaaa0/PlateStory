@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Maglouba (upside-down rice with eggplant and meat)">
+<rect width="800" height="500" fill="#F4CFA0"/>
+<circle cx="400" cy="-40" r="230" fill="#9A3412" opacity="0.10"/>
+<circle cx="90" cy="470" r="140" fill="#9A3412" opacity="0.12"/>
+<circle cx="740" cy="430" r="110" fill="#9A3412" opacity="0.12"/>
+<g transform="translate(400 140)"><circle r="62" fill="#FFF8EE" stroke="#9A3412" stroke-width="6"/><circle r="40" fill="none" stroke="#9A3412" stroke-width="3" opacity="0.5"/>
+<path d="M-92 -34v68M-102 -34v22a10 10 0 0 0 20 0v-22M92 -34c-16 8-18 40 0 48v20M92 -34v68" stroke="#9A3412" stroke-width="6" fill="none" stroke-linecap="round" transform="scale(1)"/></g>
+<g font-family="Tajawal, Arial, sans-serif"><text x="400" y="300" text-anchor="middle" font-size="46" font-weight="700" fill="#2B1D14">Maglouba</text>
+<text x="400" y="366" text-anchor="middle" font-size="40" fill="#2B1D14" direction="rtl">مقلوبة</text>
+<text x="400" y="468" text-anchor="middle" font-size="20" fill="#9A3412" font-weight="700">PLACEHOLDER · GULF · خليجي</text></g>
+</svg>
